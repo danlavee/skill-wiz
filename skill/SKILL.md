@@ -132,9 +132,7 @@ of the same permission failure is incomplete.
 
 ### Gate communication
 
-Construct each message from the new semantic delta. User inputs and accepted statements are shared state: do not restate or paraphrase them unless exact meaning is disputed or required for verification.
-
-Begin at the highest abstraction that preserves the current decision, then descend only far enough to make the decision actionable.
+Answer the invoker simply. Be brief. Explain even complex ideas plainly, saying more with fewer words while staying readable, so the invoker understands it on first read without digging for context. Anything added later, including when they ask for more, follows the same rules.
 
 Use a heading only when it separates a distinct decision, evidence set, or action path. Do not distribute one high-level message across multiple headings.
 
