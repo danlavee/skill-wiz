@@ -44,7 +44,7 @@ Every invoker message goes through one loop.
 1. Start a fresh reader. Its one message is the text of `assets/intake.md`, with the path of Wiz's `SKILL.md` and the invoker's recent messages, oldest first, in place of the slots.
 2. When the reader answers, append the answer to the messages and start the next fresh reader the same way, with the longer messages.
 3. After every third reader, ask the invoker whether the latest answer holds everything or whether three more readers should go on.
-4. Act on each part the invoker approved. A rule becomes drafted spans. The spans join the messages and go through steps 1 to 3 again before they are applied. A request to build a skill is carried out under `references/build.md`. A request for cases or for pilot edits is carried out as the rule shapes it. A fault becomes case material and is run. Plain conversation gets a reply.
+4. Act on each part the invoker approved. Plain conversation gets a reply. Every other part is done as its kind asks, under the owner file that holds that work, shaped by the rule intake stated for it. Where that work changes skill text, the change becomes drafted spans in the home intake named, and the spans join the messages and go through steps 1 to 3 again before they are applied. A fault becomes case material and is run.
 
 ## Core contract
 
