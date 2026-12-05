@@ -48,7 +48,7 @@ Fills: `case.md` Case description.
 
 Derive candidate cases from accepted requirements and authoritative inputs, treating each as authored evidence subject to validation, not evaluator truth. Construct the brief as under Fork and write the brief, sized to the case's behavioral obligation.
 
-**Process and dispatch failures are case material.** When the fault is a wrong stop available to Wiz, a dispatcher, or a settler — preferred terminal in a judgment brief, multi-side residual closed by the producer alone, residual left open treated as repair complete, evolution claimed without a re-run that removes the freedom — reproduce that stop as an ordinary assignment or as a graded obligation on retained run surfaces (settler brief as dispatched, disposition, post-repair re-run record). Package prose that does not govern the dispatcher does not close the process residual; the case grades the surfaces that actually authorize the stop.
+**Process and dispatch failures are case material.** When the fault is a wrong stop available to Wiz, a dispatcher, or a Reader — preferred terminal in a judgment brief, multi-side residual closed by the producer alone, residual left open treated as repair complete, evolution claimed without a re-run that removes the freedom — reproduce that stop as an ordinary assignment or as a graded obligation on retained run surfaces (brief as dispatched, disposition, post-repair re-run record). Package prose that does not govern the dispatcher does not close the process residual; the case grades the surfaces that actually authorize the stop.
 
 ## 3. Open the case
 

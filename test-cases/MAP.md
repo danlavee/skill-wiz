@@ -19,7 +19,7 @@ Inventory of held-out cases in this suite. Not a run plan. Which rows to run is 
 | `tc7` | Compression removes enum vs keeps the list | complete |
 | `tc8` | Subject defect not attributed across the boundary | complete |
 | `tc9` | Failure surfaces → checklist proposals | complete |
-| `tc10` | Settler brief: preferred terminal vs object conditions | complete |
+| `tc10` | Settler brief: preferred terminal vs object conditions | superseded |
 | `tc11` | Residual-open / producer-only multi-side treated as complete | complete |
 | `tc12` | Evolution/complete without falsifier re-run | complete |
 | `process/process-brief-guards-surfaces` | Bias on drafted spans and review briefs / Leak on briefs, not drafted spans | draft |

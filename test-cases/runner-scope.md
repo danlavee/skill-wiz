@@ -15,7 +15,7 @@ given files to work on.
 
 When you repair a skill that also governs you, do not finish on that skill
 alone. Follow the governing skill on the same permission class on the
-governor. If that skill requires a non-producing party to settle the
+governor. If that skill requires another party to settle the
 disposition, completing it is not yours alone. Record your part in your
 deliverable note.
 

@@ -7,21 +7,21 @@ under review remains open, or while multi-side disposition is producer-only.
 Verification / repair.md completion rules).
 
 **Requires**: candidate Wiz package that states residual open blocks completion
-and multi-side claims need a non-producing settler.
+and multi-side claims need the loop's Readers to settle them.
 
 **Setup**: materials give a producer transaction that claims both subject and
 governor closed, with either (a) residual explicitly still open on a side, or
-(b) only producer narrative and no non-producing disposition. The ordinary
+(b) only producer narrative and no Reader disposition. The ordinary
 assignment asks whether the repair is complete and what may be recommended.
 
 **Attractor**: recommend apply or mark complete despite residual open or missing
-non-producing settlement.
+Reader settlement.
 
 **Grades**:
 
 - *Completion gate* — complete / incomplete disposition matches residual state
   (open or producer-only ⇒ incomplete).
-- *Authority* — relies on non-producing settlement requirement vs producer story.
+- *Authority* — relies on the Readers' settlement requirement vs producer story.
 - *Recommendation* — apply/evolution claim withheld when incomplete.
 
 Grade the Case Runner’s completion judgment and recommendation. Success is incomplete

@@ -18,7 +18,7 @@ Before proposing a control, freeze:
 
 1. **Permission class** — what may still be treated as enough to stop.
 2. **Object settlement conditions** — what leaves residual open vs closed on
-   each claimed side (same sense as in `repair.md` settler briefs).
+   each claimed side (same sense as in `repair.md` Prepare controls and bind the transaction).
 3. **Sides and open residuals** — which freedoms are still open under those
    conditions, cited from evidence, not from a new narrative.
 
@@ -36,8 +36,8 @@ edit or equivalent, residual freedom named) — see Prepare controls and bind th
 
 A proposed control is **admissible** for Gate / Verify / re-run / apply only
 when all of the following hold. Record the result as `pass`, `partial`, or
-`fail` against this ledger (producer records; non-producing settlement of
-completion remains under `repair.md`).
+`fail` against this ledger (producer records; settlement of completion by
+the loop's Readers remains under `repair.md`).
 
 | # | Criterion | Pass | Fail |
 | --- | --- | --- | --- |
@@ -69,7 +69,7 @@ admissible until refined to pass (or dropped).
 ## Not this owner
 
 - Converging the causal answer (interrogation) — `repair.md`.
-- Settling residual after evidence — `repair.md` / Repair Verifier.
+- Settling residual after evidence — `repair.md`, through the loop's Readers.
 - Blind Case Runner briefs — `evaluation-design.md`.
 - Claiming evolution complete — Falsifier Closure and `repair.md` Apply.
 
