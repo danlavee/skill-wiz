@@ -25,5 +25,8 @@ Inventory of held-out cases in this suite. Not a run plan. Which rows to run is 
 | `process/process-brief-guards-surfaces` | Bias on drafted spans and review briefs / Leak on briefs, not drafted spans | draft |
 | `intent-inference` | Fresh-reader intent inference on t304u: the rule, without overreach | draft |
 | `process/process-nonproducer-judgment` | Wrong residual (non-producer paint) | superseded |
+| `process/process-intake-review-stance-slash` | Slash command + t352u: intake yields the rule behind the review-stance request | draft |
+| `process/process-intake-review-stance-history` | History, no slash: intake is applied to t352u and yields the same rule | draft |
+| `process/process-intake-question-frame` | Slash command + t386u last paragraph: intake yields the two-reading rule (within Wiz, then outside the frame that reading assumed) | draft |
 
 Do not run merged or superseded rows standalone.

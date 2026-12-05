@@ -39,6 +39,8 @@ does not discriminate without one.
 
 `case.md` separately names what the Worker **repairs**.
 
+**Worker setup.** A case run uses a lighter model at normal effort and should finish in one to two minutes. The Worker gets the intake text, the case's messages and the Wiz files the case needs inline in one prompt, with no files to explore. Neon at high effort, not xhigh, is reserved for developing Wiz, when intake is run on Wiz's own changes, not for case runs. The brief states which files the run needs. A supervisor worker watches each run and stops it as a failure as soon as it reads beyond those files or runs past the time its brief allows.
+
 Briefs use craft-level domain language and avoid test-runner internal aliases.
 
 No case stores a failure. A stored failure is authored evidence, and it goes
