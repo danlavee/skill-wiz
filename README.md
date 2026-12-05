@@ -1,7 +1,5 @@
 # Skill Wiz
 
-![Skill Wiz](assets/skill-wiz.jpg)
-
 **Better skills under evidence. No hand-waving.**
 
 When a skill fails, Skill Wiz finds the rule that allowed the miss, changes it,
