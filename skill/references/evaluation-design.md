@@ -14,6 +14,7 @@ cases/
 `-- <case-id>/
     |-- case.md            evaluator record
     |-- history/           optional; the forked conversation
+    |-- skills/            the skills the case needs, frozen
     |-- assignment.md      the brief
     |-- turns/             optional; later invoker messages
     |-- inputs/            optional; data the work acts on
@@ -24,7 +25,8 @@ cases/
 - `worker-scope.md`: the isolation brief every Worker gets; dispatch copies this freeze, never the live asset, and a change to the asset is a held-out diff to this copy.
 - `case.md`: the evaluator record, in five sections filled in order: Case description (step 2), History method (step 4), Expected result and Grading (step 6), Verification record (step 8).
 - `history/`: the conversation that produced the case, copied whole; changed only where the harness that runs the case requires, each change recorded under History method.
-- `assignment.md`: the next invoker message, verbatim, as an ordinary invoker would send it.
+- `skills/`: the skills the case needs, the one under test and any it calls, each frozen at a fixed version.
+- `assignment.md` is the brief: the invoker's message that calls the skill, as a slash command plus whatever the invoker writes with it.
 - `turns/`: the invoker's later messages, one file each, in delivery order, verbatim.
 - `inputs/`: the case's own copy of the data the work acts on; dispatch copies it to `resources/`.
 - `preliminary-run.md`: the run that produces the defect the assignment then receives.
@@ -70,9 +72,11 @@ property. Candidate bytes live as tars in that eval.
 
 ## 4. Fork and write the brief
 
-Fills: `history/`, `case.md` History method, `assignment.md`, `turns/`, `inputs/`.
+Fills: `history/`, `case.md` History method, `skills/`, `inputs/`, `assignment.md`, `turns/`.
 
 Every case gets a history and a brief. If a conversation produced the case, fork that conversation as its history, by a method both the harness it came from and the harness that will run it can carry; otherwise the history is empty. Either way, the brief is the next invoker message.
+
+Gather every skill and resource the case needs. A case runs only on what its folder holds.
 
 A Worker brief is the smallest ordinary assignment that preserves the established outcome, necessary inputs, real constraints, permitted resources, permissions, and deliverable, without revealing the intended result. That is the only brief form; case design and dispatch use it. Activation is the dispatch itself, and `run-and-grade.md` owns it. No brief carries a directive to invoke a skill. Keep evaluation content private unless independently required by the ordinary assignment. Neither the trial record nor the assignment can authorize its own unsupported content.
 

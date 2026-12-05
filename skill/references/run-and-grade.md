@@ -41,7 +41,9 @@ in `resources/`.
 
 Copy `cases/worker-scope.md` to workspace `worker-scope.md`. Copy the
 assignment the case uses into the workspace as `assignment.md`. Copy
-`inputs/` → `resources/` only when the case has it.
+`inputs/` → `resources/` only when the case has it. Copy the case's `skills/`
+into workspace `skills/`, except the skill under test, which comes from its
+candidate tar.
 
 Create every `worker-<m>` directory for every case before any dispatch.
 A workspace with `skills/` missing or empty is a terminated run. Do not
