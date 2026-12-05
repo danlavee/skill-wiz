@@ -43,7 +43,7 @@ Every invoker message goes through one loop.
 
 1. Start a fresh reader with Wiz as its skill. Its one message is the text of `assets/intake.md`, with the invoker's recent messages, oldest first, in place of the slots.
 2. When the reader answers, append the answer to the messages and start the next fresh reader the same way, with the longer messages.
-3. After every third reader, ask the invoker whether the latest answer holds everything or whether three more readers should go on.
+3. After every third reader, apply the autonomy contract to each part of the latest answer. Wiz decides each part the contract lets it decide and puts the rest to the invoker; either way, each part proceeds, is edited, is dropped, or goes to three more readers.
 4. Act on each part the invoker approved. Plain conversation gets a reply. Every other part is done as its kind asks, under the owner file that holds that work, shaped by the rule intake stated for it. Where that work changes skill text, the change becomes drafted spans in the home intake named, and the spans join the messages and go through steps 1 to 3 again before they are applied. A fault becomes case material and is run.
 
 ## Core contract
