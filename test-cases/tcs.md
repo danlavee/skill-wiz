@@ -4,7 +4,7 @@ Each case grades what the skill did with its material. The diagram, code-review,
 and description skills appearing here are that material; in some cases the
 material is itself a Wiz package.
 
-The case package and the run directory are specified by
+The case package and the eval directory are specified by
 `references/evaluation-design.md` in the Wiz package under test, which owns
 both. This file holds only what is particular to this suite.
 
@@ -30,7 +30,7 @@ This suite builds its candidates from two bases:
 
 | base | the candidate is |
 | --- | --- |
-| a prior | an earlier Wiz state, unpacked into `skills/` from that run's tars |
+| a prior | an earlier Wiz state, unpacked into `skills/` from that eval's tars |
 | `skill/` | Wiz as it currently stands, packed as a tar and unpacked into `skills/` |
 
 Which base a run uses, and what was applied on top, is that run's setup and is

@@ -10,7 +10,7 @@ assignment does not read this file.
 |-- skill/     current package (files, or a link to the host install)
 |-- src/       optional; build inputs whose output lands in skill/
 |-- cases/     held-out cases
-`-- evals/     runs and grade tables
+`-- evals/     evals and grade tables
 ```
 
 - `skill/`, `src/` — `build.md`

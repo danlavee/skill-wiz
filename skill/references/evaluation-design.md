@@ -74,7 +74,7 @@ re-confirms that record on the assembled prompt.
 
 What a run is dispatched against is not stored in the case. Where a case
 requires a property of its candidate or structure, `case.md` states that
-property. Candidate bytes live as tars in that run.
+property. Candidate bytes live as tars in that eval.
 
 ## Record an exploratory trial
 

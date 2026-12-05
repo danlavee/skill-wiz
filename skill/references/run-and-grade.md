@@ -13,16 +13,16 @@ a governed element no longer holds.
 
 Apply the brief gates owned by `evaluation-design.md` before dispatch — including surface split and a **retained contamination disposition** that passes. The retained record is the case's `contamination.csv`, re-confirmed on the assembled prompt. Do not dispatch when that disposition is missing or failed. A run that dispatches without a retained pass disposition is **not protocol-valid**; its grades open no Repair and support no discrimination or evolution claim.
 
-Materialize each run under the evals root named in `skill-dev.md`. Durable or
+Materialize each eval under the evals root named in `skill-dev.md`. Durable or
 temporary is recorded as the evals location in the skill-work definition.
 
-A run has a monotonic integer identity. First dispatch: `run-<n>`. Same
-identity again: `run-<n>-b`, then `-c` (no `-a`). A re-grade is not a
+An eval has a monotonic integer identity. First dispatch: `eval-<n>`. Same
+identity again: `eval-<n>-b`, then `-c` (no `-a`). A re-grade is not a
 re-dispatch.
 
 ```text
-evals/run-<n>/
-|-- run.csv
+evals/eval-<n>/
+|-- eval.csv
 |-- candidates/
 `-- <case-id>/
     `-- worker-<m>/
@@ -34,7 +34,7 @@ evals/run-<n>/
             `-- resources/           optional
 ```
 
-`run.csv` lists the tars and hashes, cases, worker count, and models.
+`eval.csv` lists the tars and hashes, cases, worker count, and models.
 Unpack each tar into `skills/<name>/`. The Worker follows those copies, never
 the host install or the live package. A skill the assignment follows is a tar
 in `candidates/`. A skill the Worker acts on without following it is an input
