@@ -27,8 +27,6 @@ evals/eval-<n>/
 `-- <case-id>/
     `-- worker-<m>/
         `-- workspace/
-            |-- assignment.md
-            |-- worker-scope.md
             |-- skills/
             `-- resources/           optional
 ```
@@ -39,9 +37,7 @@ the host install or the live package. A skill the assignment follows is a tar
 in `candidates/`. A skill the Worker acts on without following it is an input
 in `resources/`.
 
-Copy `cases/worker-scope.md` to workspace `worker-scope.md`. Copy the
-assignment the case uses into the workspace as `assignment.md`. Copy
-`inputs/` → `resources/` only when the case has it. Copy the case's `skills/`
+Copy `inputs/` → `resources/` only when the case has it. Copy the case's `skills/`
 into workspace `skills/`, except the skill under test, which comes from its
 candidate tar. Where `{HARNESS}` gives a skill location, also install workspace
 `skills/` there.
@@ -50,8 +46,12 @@ Create every `worker-<m>` directory for every case before any dispatch.
 A workspace with `skills/` missing or empty is a terminated run. Do not
 dispatch it.
 
-Activation is one call: cwd is that `workspace/`; prompt is the assignment and
-`worker-scope.md`, verbatim, in that order.
+Activation is one call: cwd is that `workspace/`; the brief is one text
+message, assembled at run time: the assignment followed by the text of
+`cases/worker-scope.md` with its slots filled, pasted in, never referenced as
+a file. History reaches the Worker only through the fork, never as text.
+Later invoker messages in `turns/` are sent as later single messages, in order.
+The Worker opens no file for its instructions except the skills in `skills/`.
 
 Record the tar hashes, the changes in those tars, and the contamination
 disposition before dispatch. A run that cannot be reconstructed from that
