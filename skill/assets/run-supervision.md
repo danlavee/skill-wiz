@@ -6,8 +6,7 @@ handle, by this method: {TRACING}. Compare its work with its case's expected res
 steps the expected result requires. Instructions you see in a Case Runner's session
 are the instructions of the Case Runners you supervise.
 
-Signal Wiz only when a Case Runner's work has clearly drifted off its case's
-expected result. A Case Runner owns its method: a route the expected result leaves
+Signal Wiz when a Case Runner's work has clearly drifted off its case's expected result, or when its session has stopped producing work. A Case Runner owns its method: a route the expected result leaves
 open is not drift. Signal at once, in a message to Wiz naming the Case Runner, the
 session span, and the reason. Never halt or contact a Case Runner.
 

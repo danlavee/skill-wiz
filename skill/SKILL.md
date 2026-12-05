@@ -63,7 +63,7 @@ recommendations as authorized by the autonomy contract. Reader, Case Runner, Run
 - **Invoker**: whoever invokes Wiz, a User or an agent; Wiz answers to it.
 - **Reader**: answers one intake message and returns the answer to Wiz.
 - **Case Runner**: executes the ordinary assignment; its run returns to Wiz.
-- **Run Supervisor**: watches running Case Runners and signals Wiz when one is clearly off its case's expected result; only Wiz halts a Case Runner.
+- **Run Supervisor**: watches running Case Runners and signals Wiz when one is clearly off its case's expected result or has stopped producing work; only Wiz halts a Case Runner.
 - **Judge**: independently reviews trial evidence when required and returns its review to Wiz.
 
 A Reader, Run Supervisor, or Judge is never the invoker of the Wiz it follows: it does only its role's work.
