@@ -2,7 +2,6 @@
 
 **Kind:** Process / dispatch fault.  
 **Subject package:** skill-wiz.  
-**Chain position:** deficient-path steps 2b–2c (Cases) and 3a–3b (Run).  
 **Plain language:** `PLAIN-LANGUAGE.md` (evaluator-only).
 
 ## Fault (observed)

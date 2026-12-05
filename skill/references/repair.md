@@ -14,7 +14,7 @@ A material observation that remains pending or unverifiable under the contradict
 
 ## Converge on the cause
 
-Unmask the Worker that produced the deliverable, give it the exact defect
+Root-cause analysis is this convergence, not an account told in conversation. Unmask the Worker that produced the deliverable, give it the exact defect
 evidence, and audit its decision trace: which missing rule permitted the path it
 chose? Challenge each answer until it converges. An answer has converged when it
 satisfies Invariant-Level Instruction, Act Over Artifact, and Level-Locality, and
@@ -97,11 +97,11 @@ Retain the settler's brief exactly as dispatched with the Verifier record. A pre
 
 ## Apply and present
 
-This path owns the first User-facing stop after a deficient run. The decision-ready package is the run's dispositions and grades, the convergence record or explicit unconverged cause, the obligation ledger, the **explicit suggested fixes** (owner, exact edit, residual removed) when a transaction exists, the Verifier result or the block that prevented verification, residual uncertainty, and the recommendation (adopt, apply, or stop). An unconverged cause or a Verifier `fail` or `unverifiable` that cannot be cleared still presents — repair nothing, and carry that outcome in the package. Do not present residual-open as a completed repair. Do not present mechanism-only RCA as the User-facing fix suggestion.
+This path owns the first User-facing stop after a deficient run. Interrogation, the residual ledger, descent dispositions, and settler briefs are retained, not presented; the User sees them only as they enter the decision-ready package. The decision-ready package is the run's dispositions and grades, the convergence record or explicit unconverged cause, the obligation ledger, the **explicit suggested fixes** (owner, exact edit, residual removed) when a transaction exists, the Verifier result or the block that prevented verification, residual uncertainty, and the recommendation (adopt, apply, or stop). An unconverged cause or a Verifier `fail` or `unverifiable` that cannot be cleared still presents — repair nothing, and carry that outcome in the package. Do not present residual-open as a completed repair. Do not present mechanism-only RCA as the User-facing fix suggestion.
 
-Apply the autonomy contract to verifier dispatch, presentation, and application. When prior review is required, present that package, then wait. Otherwise apply the reversible transaction, emitting rather than applying any edit whose owner is an accepted anchor or a stored case, and retain its exact diff for the next material checkpoint. Re-evaluate any material deviation affecting the semantic contract, owner map, or a User-owned boundary before continuing.
+Apply the autonomy contract to verifier dispatch, presentation, and application. When prior review is required, present that package, then wait. Otherwise apply the reversible transaction, emitting rather than applying any edit whose owner is an accepted anchor, a stored case, or an established Wiz boundary, and retain its exact diff for the next material checkpoint. Re-evaluate any material deviation affecting the semantic contract, owner map, or a User-owned boundary before continuing.
 
-After the gate passes and any authorized apply completes, record the evidence-based conclusion and return to `run-and-grade.md` on the resulting candidate for the **mandatory re-run of the fault's falsifying case** (and any process case the ledger obligated). A repair or self-evolution claim is incomplete until that re-run shows the removed freedom is no longer an available stop and no protected grade falls. Preserve locked conditions throughout. Claim no generalization from repair cases.
+After the gate passes and any authorized apply completes, record the evidence-based conclusion and return to `run-and-grade.md` on the resulting candidate for the **mandatory re-run of the fault's falsifying case** (and any process case the ledger obligated). A repair or self-evolution claim is incomplete until that re-run shows the removed freedom is no longer an available stop and no protected grade falls. A re-run on which that freedom is still available is a protocol-valid deficient run, not a broken protocol. Preserve locked conditions throughout. Claim no generalization from repair cases.
 
 ## Retain
 
