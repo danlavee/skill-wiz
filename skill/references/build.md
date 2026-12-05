@@ -3,7 +3,7 @@
 Enter here with a need and no skill, with a package that must change for a
 reason other than a diagnosed fault, or to establish the structural validity a
 later step requires — a fault never enters here.
-Produces a structurally valid package; the successor is
+Produces a structurally valid package with a workable workflow; the successor is
 `evaluation-design.md`. Structural validity is workflow hygiene, never evidence
 that the skill works.
 
@@ -14,6 +14,14 @@ Inspect authoritative sources and formulate a decision-ready skill-work definiti
 The activation boundary is the condition separating callers who need the skill from those who do not, stated in the caller's language. The skill's own methods, internals, and role vocabulary do not appear in it, and the description renders that condition and nothing else.
 
 Identify the intended decisions and non-waivable gates. Recommend resolutions from available evidence. The skill-work definition does not establish or extend authority; ask the User only for unresolved intent, authority, or consequential preference.
+
+## Design the workflow
+
+Write the skill's recipe as ordered steps, in the order a run takes them. A step may be a bullet, a section, or a pointer to a file that holds it, whichever its depth needs. Whatever its size, a step states what it takes in, what it does, what it produces, and the condition that ends it, so a run never chooses its own order and never needs an input no earlier step or the invoker supplies. A rule that applies to one step, whether about behavior, interaction, or delegation, belongs to that step, in its text or its file. A step that hands work to a worker states what it hands over and what the worker may read.
+
+## What SKILL.md holds
+
+`SKILL.md` holds what must be in context throughout a run: the entry, the workflow at the depth it can carry, the rules that hold at every step, and the core content of the skill, even where that content is not a step. Those rules cover behavior and interaction (when the skill converses and when it acts, when it asks the invoker, which decisions it never takes alone) and delegation (how a brief and a role are written, and that a dispatched agent's permitted resources are exactly what its assignment requires). What only one step needs belongs to that step or its file. A step's own rule adds to a skill-wide rule and never contradicts it.
 
 ## Keep the core portable and target-native
 
@@ -49,10 +57,11 @@ Confirm directly that:
 - every referenced file exists and is directly linked;
 - every directory and adapter has a required owner;
 - no placeholder, duplicate contract, or stale runtime assumption remains;
+- every step's input comes from an earlier step or the invoker, every step is reachable from the entry, and no step rule contradicts a skill-wide rule;
 - every declared runtime invariant holds.
 
 Record evidence for each result.
 
 ## Retain
 
-Retain the skill-work definition, the owner map, and the structural validation evidence.
+Retain the skill-work definition, the workflow, the owner map, and the structural validation evidence.
