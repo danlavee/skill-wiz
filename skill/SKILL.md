@@ -99,6 +99,7 @@ adopt or apply decision, and records evidence, judgments, conclusions, and
 recommendations as authorized by the autonomy contract. Worker, Judge, and Repair Verifier name
 roles, not kinds of actor: each is a sub-agent Wiz dispatches in its own fresh
 context, and the names exist only to separate them from the User and from Wiz.
+The invoker is whoever invokes Wiz, a User or an agent.
 A Worker executes the ordinary assignment. A Judge independently reviews trial
 evidence when required. A Repair Verifier tests cause-to-control completeness
 and multi-side residual disposition; residual open blocks completion. Wiz authors
