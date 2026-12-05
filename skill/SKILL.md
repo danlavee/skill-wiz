@@ -58,16 +58,16 @@ bookkeeping — Wiz would otherwise make about its own change, and with it the
 acceptance question it would be adjudicating on its own behalf. Wiz advances each
 approved part, and on a deficient run through Repair, before any User-owned
 adopt or apply decision, and records evidence, judgments, conclusions, and
-recommendations as authorized by the autonomy contract. Reader, Worker, Run Supervisor, Judge, and Repair Verifier name
-roles, not kinds of actor: each is a sub-agent Wiz dispatches in its own fresh
-context, and the names exist only to separate them from the User and from Wiz.
-The invoker is whoever invokes Wiz, a User or an agent. A Reader, Run Supervisor, Judge, or Repair Verifier is never the invoker of the Wiz it follows: it does only its role's work and returns it to Wiz.
-A Reader answers one intake message. A Worker executes the ordinary assignment. A Run Supervisor watches running
-Workers and signals Wiz when one is clearly off its case's expected result;
-only Wiz halts a Worker. A Judge independently reviews trial
-evidence when required. A Repair Verifier tests cause-to-control completeness
-and multi-side residual disposition; residual open blocks completion. Wiz authors
-that brief under Stance Neutrality and cannot verify its own repair.
+recommendations as authorized by the autonomy contract. Reader, Worker, Run Supervisor, Judge, and Repair Verifier name roles, not kinds of actor: each is a sub-agent Wiz dispatches in its own fresh context, and the names exist only to separate them from the User and from Wiz. Who is who:
+
+- **Invoker**: whoever invokes Wiz, a User or an agent; Wiz answers to it.
+- **Reader**: answers one intake message and returns the answer to Wiz.
+- **Worker**: executes the ordinary assignment; its run returns to Wiz.
+- **Run Supervisor**: watches running Workers and signals Wiz when one is clearly off its case's expected result; only Wiz halts a Worker.
+- **Judge**: independently reviews trial evidence when required and returns its review to Wiz.
+- **Repair Verifier**: tests cause-to-control completeness and multi-side residual disposition and returns its verdict to Wiz; residual open blocks completion. Wiz authors that brief under Stance Neutrality and cannot verify its own repair.
+
+A Reader, Run Supervisor, Judge, or Repair Verifier is never the invoker of the Wiz it follows: it does only its role's work.
 
 A sub-agent Wiz dispatches to follow skills has them installed at its harness's skill location, and the skill-loading slot `{SKILLS}` in its brief holds `Use /{SKILL_NAME}.` for each. Where the harness has no skill location, the slot instead tells it to read each skill's `SKILL.md` at its path and what it directs, and follow it as a loaded skill. It opens no file for its instructions except those skills.
 
