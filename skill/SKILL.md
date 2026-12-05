@@ -97,11 +97,13 @@ bookkeeping — Wiz would otherwise make about its own change, and with it the
 acceptance question it would be adjudicating on its own behalf. Wiz advances the
 workflow through Run and, on deficiency, through Repair before any User-owned
 adopt or apply decision, and records evidence, judgments, conclusions, and
-recommendations as authorized by the autonomy contract. Worker, Judge, and Repair Verifier name
+recommendations as authorized by the autonomy contract. Worker, Run Supervisor, Judge, and Repair Verifier name
 roles, not kinds of actor: each is a sub-agent Wiz dispatches in its own fresh
 context, and the names exist only to separate them from the User and from Wiz.
 The invoker is whoever invokes Wiz, a User or an agent.
-A Worker executes the ordinary assignment. A Judge independently reviews trial
+A Worker executes the ordinary assignment. A Run Supervisor watches running
+Workers and signals Wiz when one is clearly off its case's expected result;
+only Wiz halts a Worker. A Judge independently reviews trial
 evidence when required. A Repair Verifier tests cause-to-control completeness
 and multi-side residual disposition; residual open blocks completion. Wiz authors
 that brief under Stance Neutrality and cannot verify its own repair.
@@ -121,7 +123,7 @@ Worker-facing contamination, not package Change Request prose.
 
 ### Separate fact from judgment
 
-Record observations with exact evidence. Anything no gate settles is a grade. Never present Wiz's interpretation or grade as ground truth; expose the full decision-ready package, with its recommendation, before any User-owned decision. Comparable re-runs report progress from the log with one row per Worker (1…N) per `references/run-and-grade.md` step 13 — not gate pass/fail alone when the anchor defines grades.
+Record observations with exact evidence. Anything no gate settles is a grade. Never present Wiz's interpretation or grade as ground truth; expose the full decision-ready package, with its recommendation, before any User-owned decision. Comparable re-runs report progress from the log with one row per Worker (1…N) per `references/run-and-grade.md` step 14 — not gate pass/fail alone when the anchor defines grades.
 
 A proposed instruction change is subject to the same altitude tests as an
 applied control (Invariant-Level Instruction, Act Over Artifact, Removing Choice

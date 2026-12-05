@@ -80,6 +80,8 @@ Gather every skill and resource the case needs. A case runs only on what its fol
 
 `case.md` Run setup names what every run of the case uses: the harness and model that run the Worker, which for a case with history is the harness it was forked on, and the harness's skill location as `{HARNESS}`; the time limit, as the invoker sets it; the skills and resources the case uses; and which skill comes from the eval being run, as its candidate tar.
 
+For that harness, learn how it traces a live Worker session and how Wiz halts one Worker alone, verify both work, and record them in Run setup. Run setup also says whether a Run Supervisor watches the case's runs, which it can only where both are verified.
+
 A Worker brief is the smallest ordinary assignment that preserves the established outcome, necessary inputs, real constraints, permitted resources, permissions, and deliverable, without revealing the intended result. That is the only brief form; case design and dispatch use it. Activation is the dispatch itself, and `run-and-grade.md` owns it. Keep evaluation content private unless independently required by the ordinary assignment. Neither the trial record nor the assignment can authorize its own unsupported content.
 
 ## 5. Reproduce (failure-led only)

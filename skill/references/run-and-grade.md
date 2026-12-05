@@ -74,28 +74,40 @@ the skills in `skills/`.
 
 Hold recorded conditions constant across comparable runs. Preserve the initial response, actions, artifacts, trace, and state before any follow-up. Do not coach a failed Agent, use coached work as evidence, or permit consequential action beyond the recorded boundary. Keep raw artifacts separate from Wiz-authored instructions.
 
-## 7. Stop at the time limit
+## 7. Start the Run Supervisor
 
-Stop the Worker at the time limit `case.md` Run setup names.
+Wiz starts every Worker and the Run Supervisor and owns them all. Where
+`case.md` Run setup says a Run Supervisor watches, fill
+`assets/run-supervision.md`: into `{WORKERS}`, each Worker's case and trace
+handle, by the method Run setup records; into
+`{CASES}`, each case's `case.md` Expected result section, pasted as text. Send
+it to one Run Supervisor as one text message. The Run Supervisor never reads
+`case.md` as a file.
 
-## 8. Run the conversational review
+## 8. Stop at the time limit
+
+Only Wiz halts a Worker. Halt it at the time limit `case.md` Run setup names.
+While Workers run, watch for Run Supervisor signals, and on each one halt the
+Worker it names, by the method Run setup records.
+
+## 9. Run the conversational review
 
 When the record includes conversational review, send its fixed prompt as a separate turn after the initial result is preserved, never as part of the assignment. Use it to expose the Agent's goal model, account of work, experienced difficulty, completion judgment, and unresolved gaps. Permit no result change afterward and grade the reflection separately. Self-assessment is evidence about the Agent's model, not verification of the result, and it opens the interrogation loop rather than settling it.
 
-## 9. Grade
+## 10. Grade
 
 Grade only a protocol-valid first result. Grade each `case.md` property on its
 levels (met, partly met, not met), as `evaluation-design.md` step 6 sets out. Record each gate disposition with the artifact, diagnostic, trace, or viewed surface establishing it. A Worker's own claim that work is complete closes no semantic, Judge, transition, or promotion authority.
 
 When a graded property cannot be settled by a gate, dispatch independent Judges with identical briefs and resources — enough independent looks that no one reviewer's omission decides what gets graded, which sets the minimum at three. Each examines every delivered surface in the form the accepted result requires, comparing only the accepted desired result with the untouched first result, and grades each property citing localized evidence. The desired result is an exemplar only for the case's properties; ungraded content creates no deficiency, but a reviewer may add a property `case.md` omitted, and one reviewer is enough to carry it. Wiz must not produce, repair, or complete the result. Preserve every review separately.
 
-## 10. Resolve disagreements
+## 11. Resolve disagreements
 
 Verify hard conflicts directly and retain soft disagreement without voting. A factual observation only one reviewer makes is verified on its own evidence; the others' silence is not evidence against it. Only opposed factual observations enter the states `observed -> opposed -> replay-pending -> resolved | unverifiable`, replayed by fresh reviewers on the same artifact, property, evidence, and digests without prior votes. A pending or unverifiable material contradiction blocks promotion.
 
 Record only decision-relevant observations, evidence, and uncertainty. Require no ordinal score the anchor has not defined, and no per-dimension alternative or recommendation.
 
-## 11. Decide and present
+## 12. Decide and present
 
 Record every gate disposition and grade with its evidence. Do not edit the subject here.
 
@@ -107,15 +119,15 @@ When a run or repair package claims multi-side residual closed, or that a side n
 
 Only a run with no deficiency presents the evaluation decision and recommendation under the fact-and-judgment contract, as an adoption-oriented package. A post-repair return here is not clean until the fault's falsifying case (and any obligated process case) has been re-run and shows no deficiency on the repaired freedom.
 
-## 12. Retain and log
+## 13. Retain and log
 
-Retain the exact assignment, resource manifest and Judge brief, the contamination disposition at dispatch, the untouched first response and artifacts, the access trace and diagnostics, each separate Judge review, contradiction states, and final dispositions. When a Repair Verifier or other non-producing settler ran, retain the settler brief as dispatched and its disposition with the rest of the run record.
+Retain the exact assignment, resource manifest and Judge brief, the contamination disposition at dispatch, the untouched first response and artifacts, the access trace and diagnostics, each separate Judge review, contradiction states, and final dispositions. When a Repair Verifier or other non-producing settler ran, retain the settler brief as dispatched and its disposition with the rest of the run record. When a Run Supervisor ran, retain its brief as sent, its trace, each signal, and each halt Wiz made on it.
 
 Append each run to the one log at the held-out evaluation location — one log for the anchor, never one per case. A row is one run, keyed by the case, the candidate, the Worker, and the model that ran that Worker, without which two runs cannot be told apart. Give every grade the anchor defines its own column and carry each disposition's evidence to the archive the row cites; an aggregate the anchor defines is reported beside its parts and never in place of them, because a repair is gated on a grade that falls and a mean can rise while one does. Record in prose what a cell cannot carry: where the Worker stopped, and anything the run said about the case rather than about the candidate.
 
 A case records what it grades and a run's evidence records one result. The log is the only place runs of one case become comparable across candidates, which is what `repair.md` gates a transition on.
 
-## 13. Report progress
+## 14. Report progress
 
 After a comparable re-run (new candidate, post-apply, or post-package change), report **progress** from the log — not only gate pass/fail. A suite or decision-ready package that claims re-run quality without this comparison has not reported progress.
 
