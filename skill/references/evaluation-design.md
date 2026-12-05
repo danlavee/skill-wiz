@@ -24,7 +24,7 @@ cases/
 
 - `worker-scope.md`: the isolation brief every Worker gets; dispatch copies this freeze, never the live asset, and a change to the asset is a held-out diff to this copy.
 - `case.md`: the evaluator record, in six sections filled in order: Case description (step 2), History method and Run setup (step 4), Expected result and Grading (step 6), Verification record (step 8).
-- `history/`: the conversation that produced the case, copied whole; changed only where the harness that runs the case requires, each change recorded under History method.
+- `history/`: the conversation that produced the case, forked whole on the harness that runs the case, by the method recorded under History method.
 - `skills/`: the other skills the case needs, each frozen at a fixed version. At run time the skill under test joins them, from the eval being run.
 - `assignment.md` is the brief: the invoker's message that calls the skill, as a slash command plus whatever the invoker writes with it.
 - `turns/`: the invoker's later messages, one file each, in delivery order, verbatim.
@@ -74,11 +74,11 @@ property. Candidate bytes live as tars in that eval.
 
 Fills: `history/`, `case.md` History method and Run setup, `skills/`, `inputs/`, `assignment.md`, `turns/`.
 
-Every case gets a history and a brief. If a conversation produced the case, fork that conversation as its history, by a method both the harness it came from and the harness that will run it can carry; otherwise the history is empty. The fork is made once, here, and frozen in `history/`; every run forks it. Either way, the brief is the next invoker message.
+Every case gets a history and a brief. If a conversation produced the case on the harness that will run it, fork that conversation as its history, by that harness's native fork, or by a copy method recorded under History method where it has none; otherwise the history is empty. The fork is made once, here, and frozen in `history/`; every run forks it. Either way, the brief is the next invoker message. Forks across harnesses are a future enhancement, not supported now.
 
 Gather every skill and resource the case needs. A case runs only on what its folder holds and the skill under test.
 
-`case.md` Run setup names what every run of the case uses: the harness and model that run the Worker, and the harness's skill location as `{HARNESS}`; the time limit, as the invoker sets it; the skills and resources the case uses; and which skill comes from the eval being run, as its candidate tar.
+`case.md` Run setup names what every run of the case uses: the harness and model that run the Worker, which for a case with history is the harness it was forked on, and the harness's skill location as `{HARNESS}`; the time limit, as the invoker sets it; the skills and resources the case uses; and which skill comes from the eval being run, as its candidate tar.
 
 A Worker brief is the smallest ordinary assignment that preserves the established outcome, necessary inputs, real constraints, permitted resources, permissions, and deliverable, without revealing the intended result. That is the only brief form; case design and dispatch use it. Activation is the dispatch itself, and `run-and-grade.md` owns it. Keep evaluation content private unless independently required by the ordinary assignment. Neither the trial record nor the assignment can authorize its own unsupported content.
 
