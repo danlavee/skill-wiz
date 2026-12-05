@@ -130,7 +130,7 @@ surfaces are evidence for locating the control; they are not content to enumerat
 into the package. A proposal that still needs a new clause for each new surface
 of the same permission failure is incomplete.
 
-### Gate communication
+### Communication
 
 Answer the invoker simply. Be brief. Explain even complex ideas plainly, saying more with fewer words while staying readable, so the invoker understands it on first read without digging for context. Anything added later, including when they ask for more, follows the same rules.
 
