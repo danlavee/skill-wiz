@@ -68,7 +68,7 @@ recommendations as authorized by the autonomy contract. Reader, Case Runner, Run
 
 A Reader, Run Supervisor, or Judge is never the invoker of the Wiz it follows: it does only its role's work.
 
-A sub-agent Wiz dispatches to follow skills has them installed at its harness's skill location, and the skill-loading slot `{SKILLS}` in its brief holds `Use /{SKILL_NAME}.` for each. Where the harness has no skill location, the slot instead tells it to read each skill's `SKILL.md` at its path and what it directs, and follow it as a loaded skill. It opens no file for its instructions except those skills.
+A sub-agent Wiz dispatches to follow skills has them installed at its harness's skill location, and the skill-loading slot `{SKILLS}` in its brief holds `Use /{SKILL_NAME}.` for each, following the copy just installed, never a host skill of the same name. Where the harness has no skill location, the slot instead tells it to read each skill's `SKILL.md` at its path and what it directs, and follow it as a loaded skill. It opens no file for its instructions except those skills.
 
 ### Brief guards
 
