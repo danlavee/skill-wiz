@@ -101,7 +101,7 @@ Use a heading only when it separates a distinct decision, evidence set, or actio
 ### Retain evidence
 
 Retain whatever proves protocol validity and every disposition. Keep all of it
-outside the subject skill and inaccessible to later Builders. Each owner file
+outside the subject skill and inaccessible to later authors. Each owner file
 names the artifacts its own work must retain.
 
 ### Self-application

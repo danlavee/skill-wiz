@@ -1,8 +1,8 @@
 # Build
 
-Enter here with a need and no skill, with a package that must change for a
+Build starts with a need and no skill, with a package that must change for a
 reason other than a diagnosed fault, or to establish the structural validity a
-later step requires — a fault never enters here.
+later step requires — never with a fault.
 Produces a structurally valid package with a workable workflow; the successor is
 `evaluation-design.md`. Structural validity is workflow hygiene, never evidence
 that the skill works.

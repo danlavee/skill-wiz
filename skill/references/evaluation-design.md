@@ -1,6 +1,6 @@
 # Evaluation Design
 
-Enter here with a skill and no qualified cases, or with an observed failure in
+Evaluation design starts with a skill and no qualified cases, or with an observed failure in
 any state — a failure is case material, not a repair ticket. Produces an
 accepted evaluation record — an exploratory trial record or a locked anchor; the
 successor is `run-and-grade.md`.
@@ -169,4 +169,4 @@ Suite files must not restate a competing run policy.
 
 Fills no case file; keeps the record.
 
-Retain the anchor identity, each case's derivation and verification record, every brief as dispatched, every contamination disposition (case qualify and each dispatch), and Bias or Leak fail notes when those fixtures are disposed on a brief or Change Request surface.
+Retain the anchor identity, each case's derivation and verification record, every brief as dispatched, every contamination disposition (case qualify and each dispatch), and Bias or Leak fail notes when those fixtures are disposed on a brief or on drafted spans.

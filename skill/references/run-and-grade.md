@@ -1,6 +1,6 @@
 # Run and Grade
 
-Enter here with a structurally valid skill and an accepted evaluation record.
+A run starts with a structurally valid skill and an accepted evaluation record.
 Produces gate dispositions and grades; any deficiency in either opens
 `repair.md`.
 
