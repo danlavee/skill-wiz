@@ -1,7 +1,7 @@
 # Repair
 
 Reached only from a deficiency in a protocol-valid run — a failed gate or a
-short grade — never as an entry point, and never after a User gate on that
+short grade — and never after a User gate on that
 deficiency alone. Produces a verified owner-complete transaction or an explicit
 blocked or unconverged stop; the User gate on this path is adopt or apply of
 that package. After apply, control returns to `run-and-grade.md`.
@@ -33,25 +33,21 @@ convergence, and apply only the converged invariant.
 
 ## Prepare controls and bind the transaction
 
-**Change Request Form** and **Transaction Form** are different steps. Change Request
-Form produces exact package/process spans and runs Proposal Admission
-(`proposal-admission.md`). Transaction Form binds the owner-complete edit set after
+**Drafted spans** and **Transaction Form** are different steps. Drafted spans are
+exact package/process spans and go through the loop again.
+Transaction Form binds the owner-complete edit set after
 an admissible control exists.
 
 Before binding Transaction Form edits:
 1. Freeze the residual ledger.
-2. State each explicit control. When a control is a package or process Change
-   Request, complete Proposal Admission with Dispose outcome **Admit** and User
-   acceptance of the spans before descent. Dispose **Admit** alone does not start
-   descent. A Guide bind may select **Admit** among disagreeing Review
-   dispositions; Guide bind is not itself **Admit**.
+2. State each explicit control. When a control is drafted package or process
+   spans, the invoker approves the spans after the loop, before descent.
 3. Run the descent test in `descent.md` on every proposed control that is ready
    for descent. Only an admissible (`pass`) control may enter Gate, Verify,
    re-run, or apply. A `partial` result stays on the same ledger: refine that
    proposal and re-test. A `fail` or reframe is not tested on this ledger. The
    descent test applies to this transaction itself, including process-file edits.
-   Do not run descent on a Change Request that has not yet reached **Admit** and
-   User acceptance of the spans.
+   Do not run descent on drafted spans the invoker has not yet approved.
 
 **Suggest the actual fix explicitly.** Each proposed control is a concrete
 suggestion, not only a causal story. For every obligation the transaction
@@ -63,7 +59,7 @@ refine under the same residual ledger until the suggestion is explicit, or
 record unconverged and repair nothing. Do not Gate on an inexplicit proposal.
 
 Repair owns cause convergence, residual ledger, descent, and Repair Verification
-for failure-led transactions; it does not own Proposal Admission procedure.
+for failure-led transactions.
 
 Map every affected responsibility to its authoritative owner and bind the edits as one immutable owner-complete transaction. Route every frozen finding exactly once into a conserved obligation ledger disposing each as subject control, target or evaluation control, process or runtime control, or unresolved; assign every supported obligation one control and one owner, and identify every exact replacement and superseded deletion. Do not let evidence disappear because it is unsuitable for the subject skill, and do not use a local wording edit to stand in for a cross-boundary repair.
 

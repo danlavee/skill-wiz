@@ -3,7 +3,7 @@
 Enter here with a skill and no qualified cases, or with an observed failure in
 any state — a failure is case material, not a repair ticket. Produces an
 accepted evaluation record — an exploratory trial record or a locked anchor; the
-successor entry is `run-and-grade.md`.
+successor is `run-and-grade.md`.
 
 Evaluate whether a skill helps an Agent achieve the accepted goal under ordinary
 conditions. Do not test whether the Agent can infer the preferred result.
@@ -128,14 +128,14 @@ Reject every Worker-facing proposition that fails either gate:
 and Leak guards. Leak fails are disposed by the contamination disposition above
 (Worker-facing vs evaluator-only; provenance and referential closure). Stance
 Neutrality on judgment briefs remains its own tenet; it is not a Leak fixture.
-Bias fails on a Review brief or Change Request body: instance enumeration is the
+Bias fails on a Review brief or drafted spans: instance enumeration is the
 obligation or success criterion rather than a stated mechanism and object
 settlement conditions; deleting that enumeration removes an operative constraint
 no mechanism-level clause still carries; or a recipient could satisfy the text by
 covering the enumeration without applying the mechanism. Level-Locality instance
 naming where already required is not a Bias fail. Retain Bias fail notes with the
-Proposal Admission record when the surface is a Change Request, and Bias/Leak fail
-notes with the Proposal Admission record when the surface is a Review brief.
+drafted spans they concern, and Bias/Leak fail notes with the Review brief they
+concern.
 
 ## 9. Qualify
 
@@ -161,7 +161,7 @@ When the held-out suite ships a **case map**, that map inventories cases
 (identity, what each discriminates, status). Where the map lives, and the
 numeric bound of the hard cost cap, are named by the evaluation record or
 suite (dev) layout — not this package. **Case selection** (this owner)
-matches the Change Request, residual, or claim to map rows by what they
+matches the drafted spans, residual, or claim to map rows by what they
 discriminate, under that cap, and records the selection in run evidence.
 Suite files must not restate a competing run policy.
 

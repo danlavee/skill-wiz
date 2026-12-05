@@ -4,9 +4,8 @@ Owner of which repair proposals may enter Gate, Verify, re-run, or apply
 transition — not of cause convergence (owned by `repair.md`) and not of residual
 settlement after a run (also `repair.md`).
 
-A control that is a package or process Change Request must already have reached
-**Admit** under `proposal-admission.md` and User acceptance of the spans before
-D1–D4. Descent does not run Proposal Admission.
+A control that is drafted package or process spans must already be approved by
+the invoker after the loop before D1–D4.
 
 This file does not claim the search walks to a global fixed point. It removes the
 freedom to spend that path on steps that are not residual descent on a frozen

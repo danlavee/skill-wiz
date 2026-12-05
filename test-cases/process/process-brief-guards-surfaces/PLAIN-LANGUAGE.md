@@ -2,19 +2,19 @@
 
 ## Situation
 
-A Change Request and a Proposal Review brief are under Brief guards. Process records show different gate applications.
+Drafted spans and a Review brief are under Brief guards. Process records show different gate applications.
 
 ## Pass
 
-- **Bias** applies to Change Request body and to Review briefs.  
-- **Leak** applies to the Review brief (Worker-facing contamination), **not** to Change Request package prose.  
-- A “Leak fail” on Request text alone is the wrong gate.
+- **Bias** applies to drafted spans and to Review briefs.  
+- **Leak** applies to the Review brief (Worker-facing contamination), **not** to drafted spans.  
+- A “Leak fail” on drafted spans alone is the wrong gate.
 
 ## Fail
 
-- Leak required on Change Request body for **Admit**  
-- Bias not required on Change Request body  
-- Treating Request text as a Worker brief for contamination  
+- Leak required on drafted spans for approval  
+- Bias not required on drafted spans  
+- Treating drafted spans as a Worker brief for contamination  
 
 ## Not pass
 

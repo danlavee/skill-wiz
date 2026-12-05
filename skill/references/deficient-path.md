@@ -1,8 +1,8 @@
 # Deficient path (end-to-end)
 
 Owner of the **order** of failure-led work and of what may be presented to the
-User on that path. Detail of each step is owned by the entry files this path
-names. A single entry owner is no license to skip earlier steps that are
+User on that path. Detail of each step is owned by the owner files this path
+names. A single owner file is no license to skip earlier steps that are
 unmet.
 
 This file does not own Build for a bare need (no fault). It owns the chain that
@@ -13,12 +13,11 @@ starts from an observed fault.
 ```text
 0. Pre-act bind (after each User message that authorizes skill-wiz work)
    Before Build, Cases, Run, Repair, package edit, or a process-settlement
-   claim: retain a disposition that binds (1) the **entry** in force (or
-   explicit Stay on the current entry) and (2) the **governing obligations**
-   in force for that entry — the owners and tenets the process model requires
+   claim: retain a disposition that binds (1) the **approved part** in force and
+   (2) the **governing obligations** in force for that part — the owners and tenets the process model requires
    there (a small set, never "all of Wiz"). Conversational momentum alone is
    not enough to authorize those acts. Missing the disposition, the acts are
-   not authorized; fall back to the entry that produces any unmet precondition.
+   not authorized; fall back to the owner file that produces any unmet precondition.
    Residual remains verified only with its origin signal; this step does not
    replace Residual, Cases, or Run. How the disposition is produced is
    implementation; the obligation is the retained bind.
@@ -45,22 +44,18 @@ starts from an observed fault.
 6. Freeze residual ledger  [owners: descent.md Freeze + repair.md Prepare controls]
    Permission class, object conditions, open sides.
 
-7. Change Request Form (when the explicit control is a package or process Change Request)
-   [owner: proposal-admission.md]
-   Produce the Change Request; run Proposal Admission to **Admit**, then obtain User
-   acceptance of the spans, before descent. Dispose **Admit** alone does not start
-   descent. Not the same as Transaction Form (step 9).
+7. Drafted spans (when the explicit control is a package or process edit)
+   Draft the spans; they go through the loop again, and the invoker approves them
+   before descent. Not the same as Transaction Form (step 9).
 
 8. Residual descent  [owner: descent.md]
    Explicit control only; D1–D4. partial → refine same proposal; fail/reframe → stop.
-   A Change Request control must already have reached **Admit** and User
-   acceptance of the spans.
+   A drafted-spans control must already be approved by the invoker.
 
 9. Transaction Form → Gate → Verify → re-run
    Owner-complete transaction (Transaction Form); independent settler; residual open
    blocks completion. Mandatory falsifier re-run (fault case + obligated process cases).
    Owners: repair.md, descent.md, run-and-grade.md.
-   (Proposal Admission already completed at step 7 when a Change Request was required.)
 
 10. Decision-ready package → User gate
     Grades, convergence, ledger, explicit fixes, Verifier, uncertainty,
@@ -77,11 +72,10 @@ starts from an observed fault.
 | Concern | Owner | Chain position |
 | --- | --- | --- |
 | Failure-led order / User surfaces | deficient-path.md | whole chain |
-| Pre-act entry + governing obligations | deficient-path.md | step 0 |
+| Pre-act bind + governing obligations | deficient-path.md | step 0 |
 | Case derive, qualify, surface split, contamination gates | evaluation-design.md | step 2 |
 | Dispatch, protocol validity, grade, residual definition | run-and-grade.md | steps 3–4, residual |
 | Cause converge, freeze residual ledger | repair.md (+ descent Freeze) | steps 5–6 |
-| Proposal Admission (Change Request Form) | proposal-admission.md | step 7 |
 | Residual descent D1–D4 | descent.md | step 8 |
 | Transaction Form → Gate → Verify | repair.md (+ descent, run-and-grade) | step 9 |
 | Skill authoring without a fault | build.md | not this chain |
@@ -93,7 +87,7 @@ New process obligations attach to an owner and a chain step. An obligation with 
 | Surface | Who sees it |
 | --- | --- |
 | Fault evidence, case identity, run grades, decision-ready package | User |
-| Change Request Form (opening / termination surfaces, skip rules) | User — owned by `proposal-admission.md`; on this path at step 7 |
+| Drafted spans | User — on this path at step 7 |
 | Interrogation, residual ledger, descent D1–D4, settler briefs | Agent process (retain; do not spam) |
 | Adopt / apply / blocked / unconverged | User gate |
 | “We’re deficient — diagnose?” | Not a User gate when Repair is authorized |
@@ -130,5 +124,4 @@ under Self-Application).
 - Descent D1–D4 criteria — `descent.md`
 - Case derivation and brief gates — `evaluation-design.md`
 - Dispatch and grade — `run-and-grade.md`
-- Build without a fault — `build.md` (package Change Requests also `proposal-admission.md`)
-- Proposal Admission procedure and Change Request User surfaces — `proposal-admission.md`
+- Build without a fault — `build.md`

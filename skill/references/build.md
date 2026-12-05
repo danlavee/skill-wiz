@@ -2,16 +2,10 @@
 
 Enter here with a need and no skill, with a package that must change for a
 reason other than a diagnosed fault, or to establish the structural validity a
-later entry requires — a fault enters where `SKILL.md` routes it, never here.
-Produces a structurally valid package; the successor entry is
+later step requires — a fault never enters here.
+Produces a structurally valid package; the successor is
 `evaluation-design.md`. Structural validity is workflow hygiene, never evidence
 that the skill works.
-
-When Build produces or revises package instruction text as an explicit Change
-Request (exact spans), run Proposal Admission under `proposal-admission.md` before
-writing those spans into the package. **Admit** plus User acceptance of the spans
-authorizes the write; that path is owned here together with Proposal Admission,
-not by the failure-led adopt/apply gate.
 
 ## Define the skill work
 

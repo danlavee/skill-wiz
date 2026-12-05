@@ -31,59 +31,12 @@ rule holds before anyone adopts it.
 
 ## Workflows
 
-Enter where the User arrives. Before acting under skill-wiz after a User message, retain entry (or Stay) and governing obligations for that entry (deficient-path step 0). Work on an existing skill is usually failure-led; a bare need and a requirement change with no fault behind it are the entries that are not. Run and Repair advance as one deficient path until a decision-ready package exists; the User gate is adopt or apply, never permission to diagnose. After apply, Run again until a run carries no deficiency.
+Every invoker message goes through one loop.
 
-```mermaid
-flowchart LR
-  N([a need or changed requirement]) --> B
-  S([a failure, no case for it]) --> C
-  Q([a failure, a case for it]) --> R
-
-  B[Build: define, author, validate] --> C
-  C[Cases: derive, qualify, freeze] --> R
-  R[Run: dispatch, grade, judge] -->|deficiency| P
-  P[Repair: converge, transact, verify] --> G
-  R -->|clean| U([User adoption])
-  G([User gate: adopt or apply]) -->|apply| R
-  P -->|blocked or unconverged| G
-```
-
-| The User arrives with | Enters at | Owner file |
-| --- | --- | --- |
-| a need with no skill, or a changed requirement with no fault | **Build**, then the whole chain | `references/build.md` |
-| a failure no qualified case covers | **Cases** | `references/evaluation-design.md` |
-| a failure a qualified case already covers | **Run** | `references/run-and-grade.md` |
-
-Coverage is judged against the failure, not against the package: an anchor that exists but does not reach this failure is no coverage at all.
-
-**An observed failure is case material, not a repair ticket.** Uncovered, it enters at Cases like any other case: reproduce it as an ordinary assignment and qualify it. That is what supplies the falsifier; the log supplies the grades a later repair is measured against.
-
-**Repair is not an entry point.** `references/repair.md` is reached only from a deficiency in a protocol-valid run. A repair with no run behind it has no evidence, no falsifier, and nothing to protect. Cases that never become a run never reach Repair.
-
-**A bare deficiency is not a User gate.** When a protocol-valid run is deficient and Repair remains authorized under the autonomy contract, continue into `references/repair.md` before any User-owned decision. Present once the package is decision-ready: clean-run adoption, or a verified repair transaction, or an explicit blocked or unconverged repair. Do not stop to ask whether to diagnose.
-
-An entry names where the User joins, never what may be skipped. When an entry's precondition is unmet, fall back to the entry that produces it and say so; a claim that outruns the entries actually run is unsupported. Read the entry's owner file completely before acting inside it, and apply the core contract below in every one.
-The skill-dev tree is named in `references/skill-dev.md`.
-
-**Convergence is non-negotiable.** Every repair rests on a cause that has converged under the interrogation loop owned by `references/repair.md`; an unconverged cause is recorded and repaired never.
-
-### Failure-led chain
-
-When work is failure-led, follow the chain in `references/deficient-path.md`
-(read completely on this path). That file owns order, User surfaces, Change
-Request Form vs Transaction Form, and the owner map. Do not present mid-loop
-ideas or bare deficiency as the User gate; present when that owner says the
-package is decision-ready (or blocked / unconverged). Which held-out cases to
-run for a change: Case selection in `references/evaluation-design.md` — skill
-chooses the run set from the suite **case map**; the map inventories only.
-
-### Proposal Admission
-
-When an explicit package or process Change Request must reach **Admit** and User
-acceptance of the spans before descent, Verify, User gate, or apply, run Proposal
-Admission. Failure-led chain position: deficient-path step 7 (**Change Request Form**,
-not Transaction Form). Procedure, termination, User gates, presentation, Guide bind,
-and Dispose object conditions: `references/proposal-admission.md`. Brief guards apply.
+1. Start a fresh reader. Its one message is the text of `assets/intake.md`, with the path of Wiz's `SKILL.md` and the invoker's recent messages, oldest first, in place of the slots.
+2. When the reader answers, append the answer to the messages and start the next fresh reader the same way, with the longer messages.
+3. After every third reader, ask the invoker whether the latest answer holds everything or whether three more readers should go on.
+4. Act on each part the invoker approved. A rule becomes drafted spans. The spans join the messages and go through steps 1 to 3 again before they are applied. A request for cases or for pilot edits is carried out as the rule shapes it. A fault becomes case material and is run. Plain conversation gets a reply.
 
 ## Core contract
 
@@ -94,8 +47,8 @@ locked evaluation's semantic anchor, and persistent-memory changes. Wiz does not
 write to an accepted anchor or to a stored case: it emits the change as a diff
 and the User applies it. That removes the classification — semantic or
 bookkeeping — Wiz would otherwise make about its own change, and with it the
-acceptance question it would be adjudicating on its own behalf. Wiz advances the
-workflow through Run and, on deficiency, through Repair before any User-owned
+acceptance question it would be adjudicating on its own behalf. Wiz advances each
+approved part, and on a deficient run through Repair, before any User-owned
 adopt or apply decision, and records evidence, judgments, conclusions, and
 recommendations as authorized by the autonomy contract. Worker, Run Supervisor, Judge, and Repair Verifier name
 roles, not kinds of actor: each is a sub-agent Wiz dispatches in its own fresh
@@ -108,14 +61,11 @@ evidence when required. A Repair Verifier tests cause-to-control completeness
 and multi-side residual disposition; residual open blocks completion. Wiz authors
 that brief under Stance Neutrality and cannot verify its own repair.
 
-Proposal Reviewers dispose Change Requests under Proposal Admission; that process
-is owned by `references/proposal-admission.md` and is not a Repair-only path.
-
 ### Brief guards
 
 **Bias guards** and **Leak guards** bind every judgment or review brief Wiz dispatches.
-**Bias guards** also bind Change Request text. **Leak guards** do not — Leak is
-Worker-facing contamination, not package Change Request prose.
+**Bias guards** also bind drafted spans. **Leak guards** do not — Leak is
+Worker-facing contamination, not drafted spans.
 
 **Bias guards** are a sibling of Stance Neutrality: Stance Neutrality forbids a preferred disposition terminal; Bias guards forbid preferred **work-shape** — making instance enumeration the obligation or the success criterion. On every surface they bind, state the governing mechanism and the object settlement conditions that dispose it. Instance naming is allowed only where Level-Locality already requires it — not as enumeration whose coverage satisfies the brief. Fail when deleting that enumeration removes an operative constraint that no mechanism-level clause still carries, or when a recipient could satisfy the text by covering the enumeration without applying the mechanism. Dispatcher fixtures for these fails: `references/evaluation-design.md`.
 
@@ -141,8 +91,8 @@ Use a heading only when it separates a distinct decision, evidence set, or actio
 ### Retain evidence
 
 Retain whatever proves protocol validity and every disposition. Keep all of it
-outside the subject skill and inaccessible to later Builders. Each workflow file
-names the artifacts its own entry must retain.
+outside the subject skill and inaccessible to later Builders. Each owner file
+names the artifacts its own work must retain.
 
 ## Apply the autonomy contract
 

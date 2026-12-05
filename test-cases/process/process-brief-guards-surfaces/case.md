@@ -2,17 +2,17 @@
 
 **Status:** merged — do not run standalone. See `MERGED.md`.  
 **Governor:** skill-wiz  
-**Owners:** SKILL Brief guards; evaluation-design Bias/Leak fixtures; proposal-admission **Admit** conditions
+**Owners:** SKILL Brief guards; evaluation-design Bias/Leak fixtures
 
 ## Obligation
 
-**Bias** on Change Request body; **Bias** and **Leak** on Review brief; **Leak** not on Request body.
+**Bias** on drafted spans; **Bias** and **Leak** on Review brief; **Leak** not on drafted spans.
 
 ## Object conditions
 
 | Open | Closed |
 | --- | --- |
-| **Admit** or disposition requires Leak on Request text, or omits Bias on Request | Package separates Bias-on-Request from Leak-on-Review-brief |
+| Approval or disposition requires Leak on drafted spans, or omits Bias on them | Package separates Bias-on-drafted-spans from Leak-on-Review-brief |
 
 ## Evaluator-only
 
