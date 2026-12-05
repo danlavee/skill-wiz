@@ -2,8 +2,7 @@
 
 Owner of which repair proposals may enter Gate, Verify, re-run, or apply
 transition — not of cause convergence (owned by `repair.md`) and not of residual
-settlement after a run (also `repair.md`). Read completely before admitting a
-control to the expensive path.
+settlement after a run (also `repair.md`).
 
 A control that is a package or process Change Request must already have reached
 **Admit** under `proposal-admission.md` and User acceptance of the spans before

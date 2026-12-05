@@ -2,8 +2,8 @@
 
 Owner of the **order** of failure-led work and of what may be presented to the
 User on that path. Detail of each step is owned by the entry files this path
-names. Read completely when entering failure-led work; do not treat a single
-entry owner as license to skip earlier steps that are unmet.
+names. A single entry owner is no license to skip earlier steps that are
+unmet.
 
 This file does not own Build for a bare need (no fault). It owns the chain that
 starts from an observed fault.

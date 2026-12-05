@@ -2,8 +2,7 @@
 
 A skill under development occupies a skill-dev tree, distinct from the host
 install. This file names the four roots of that work and which owner details
-each. Internals are those owners' to specify. A Worker executing an ordinary
-assignment does not read this file.
+each. Internals are those owners' to specify.
 
 ```text
 <skill-dev>/
