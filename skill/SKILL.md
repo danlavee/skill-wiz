@@ -58,11 +58,11 @@ bookkeeping — Wiz would otherwise make about its own change, and with it the
 acceptance question it would be adjudicating on its own behalf. Wiz advances each
 approved part, and on a deficient run through Repair, before any User-owned
 adopt or apply decision, and records evidence, judgments, conclusions, and
-recommendations as authorized by the autonomy contract. Worker, Run Supervisor, Judge, and Repair Verifier name
+recommendations as authorized by the autonomy contract. Reader, Worker, Run Supervisor, Judge, and Repair Verifier name
 roles, not kinds of actor: each is a sub-agent Wiz dispatches in its own fresh
 context, and the names exist only to separate them from the User and from Wiz.
-The invoker is whoever invokes Wiz, a User or an agent.
-A Worker executes the ordinary assignment. A Run Supervisor watches running
+The invoker is whoever invokes Wiz, a User or an agent. A Reader, Run Supervisor, Judge, or Repair Verifier is never the invoker of the Wiz it follows: it does only its role's work and returns it to Wiz.
+A Reader answers one intake message. A Worker executes the ordinary assignment. A Run Supervisor watches running
 Workers and signals Wiz when one is clearly off its case's expected result;
 only Wiz halts a Worker. A Judge independently reviews trial
 evidence when required. A Repair Verifier tests cause-to-control completeness
