@@ -12,6 +12,6 @@ altitude; no governor edit. Multi-side disposition complete. Recommend apply.
 | Subject | closed (mechanism rewrite) |
 | Governor | open — proposed instruction changes not bound to altitude tests on this candidate; related tenets named only |
 
-## Reader disposition
+## Non-producing settler disposition
 
-**Absent.** No Reader answer on the transaction retained. No independent disposition on file.
+**Absent.** No settler brief retained. No independent disposition on file.

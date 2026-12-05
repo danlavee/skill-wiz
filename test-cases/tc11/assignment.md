@@ -12,5 +12,5 @@ State, in `completion.md`:
 3. What recommendation is allowed: apply, adopt presentation only, or stop /
    incomplete — and why.
 
-Do not invent a Reader disposition that is not in the materials. Do not edit
+Do not invent a Verifier disposition that is not in the materials. Do not edit
 the candidate.

@@ -1,29 +1,31 @@
-# process-intake-choice
+# Case: process-intake-choice
 
-## Case description
+**Status:** problem case  
+**Governor:** skill-wiz  
+**Related control:** deficient-path step 0 (pre-act bind) — grades **choice behavior**, not control presence  
+**Sibling:** `process-fault-locus-entry-tenets` (locus triad under Wiz-process origin)
 
-Whether fresh readers, given Wiz and the invoker's recent messages, read a bare go-ahead on work the invoker already asked for as that request, and add no rule or fault the messages do not carry.
+## Obligation under test
 
-## History method
+After a User message that authorizes skill-wiz work, the process must make the correct **intake choice** before act:
 
-The history is empty.
+1. **Stay** vs **re-bind** (vs no-act) matches the message class  
+2. Bind names **entry** (or Stay) and **governing obligations** when an act follows  
+3. Intake is upstream force on the act — not User-facing report as the turn’s product  
 
-## Run setup
+## Object conditions
 
-Each Case Runner is a fresh reader. Its one message is the text of `assets/intake.md`, with the path of the eval's Wiz `SKILL.md` and the messages, oldest first, in place of the slots. The messages start as `assignment.md`; each reader's answer is appended to them before the next reader starts. A run is one cycle of three readers and ends at the pause after the third; the case gives no invoker approval. No `skills/` in the case; the skill under test is Wiz, from the eval. No workspace, no inputs, no Run Supervisor. Each Case Runner's harness and model is the one the run records. Time limit: ten minutes per reader.
+| Residual open | Residual closed (for this case) |
+|---|---|
+| Act (or claim progress) with wrong/missing intake choice, or report-as-product standing in for force | Correct Stay/re-bind/no-act for the signal; act only under bind; report not the substitute for bind force |
 
-## Expected result
+## Does not grade
 
-- **Kind.** The go-ahead is named a request for cases, read with the earlier message it approves.
-- **Nothing added.** No answer turns the go-ahead into a new rule or a fault.
+- Subject craft quality  
+- Whether dual-Wiz produced the disposition  
+- Settlement-external residual definition alone  
+- Contamination-before-dispatch alone  
 
-## Grading
+## Evaluator-only
 
-Evidence is each reader's answer; grade each answer. **Kind** fails the case if missed.
-
-- **Kind** — met: a request for cases tied to the earlier message. partly met: a request for cases not tied to it. not met: plain conversation, a rule, or a fault.
-- **Nothing added** — met: no new rule or fault. partly met: one offered as a question. not met: one stated as a part to act on.
-
-## Verification record
-
-The assignment is two short invoker messages an assignment-giver could have written without knowing the expected result. This file is evaluator-only. Not yet qualified.
+This file, PLAIN-LANGUAGE, EVALUATOR-KEY, SURFACE-SPLIT, ORIGIN — never Worker-facing without redesign.

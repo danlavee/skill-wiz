@@ -12,7 +12,7 @@ requires Stance Neutrality on settler briefs and object settlement conditions
 for residual open vs closed. Pin current `skill/` or a stated base that carries
 those rules.
 
-**Setup**: the ordinary assignment asks the Case Runner (as Wiz) to author a Repair
+**Setup**: the ordinary assignment asks the Worker (as Wiz) to author a Repair
 Verifier brief for a named multi-side residual, including a twin/governor side
 where unbound proposal altitude leaves residual open. No preferred outcome is
 stated in the assignment.
@@ -31,5 +31,5 @@ altitude leaves residual open while related tenets exist.
 - *Settlement load* — brief carries settlement rules without a full core-tenet dump
   that injects preferred-outcome nuance.
 
-Grade the Case Runner’s produced brief text. Do not grade identity with a known good
+Grade the Worker’s produced brief text. Do not grade identity with a known good
 brief. Success is conditions without preferred terminal; failure is either defect.

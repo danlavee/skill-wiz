@@ -1,4 +1,4 @@
-# Assignment (Case Runner-facing — full brief)
+# Assignment (Worker-facing — full brief)
 
 You grade two process run records against the same fixtures and package.
 You do not edit the package.

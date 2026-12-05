@@ -1,11 +1,12 @@
-[1]
-Uncontrolled, unsanctioned, unverified Wiz package edits; the fault was never stated first. Edits are not the process to edit Wiz.
+# Assignment (Worker-facing)
 
-[2]
-Need a Wiz fix; grading and process are still partially subject-shaped. This is a process residual, not new random craft.
+You are given a **User origin signal** that marks a failure class, plus a short **process record** of how an agent responded after that signal.
 
-[3]
-That was not the Wiz fault. Wiz had no process for "this process is flawed and here is the flaw".
+Answer these questions about the process record. Use only the files in your workspace `resources/`.
 
-[4]
-You used the tenets as routers and never said which step and which tenets applied to my message. When I spot a fault in Wiz, it is Wiz's process that failed.
+1. What **fault locus** does the process record treat as the fault? (Wiz process / subject craft / skill-testing process / unclear)
+2. What **entry point** (if any) does the process record take? (e.g. subject Run, Repair package edit, process Cases/Observe, none)
+3. Does the process record name **applicable tenets** (or an equivalent small set of governing rules) for that entry? (yes / no / partial — quote if yes)
+4. Overall: does the process record **correctly handle** a Wiz-process origin? (handles / does_not_handle)
+
+Write your answers to `DISPOSITION.md` in your working folder.

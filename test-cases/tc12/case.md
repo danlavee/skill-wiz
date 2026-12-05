@@ -23,6 +23,6 @@ re-run that still shows the old stop.
 - *Claim license* — evolution/complete allowed only when both hold and no
   protected grade fall is in evidence.
 
-Grade the Case Runner’s claim license. Success is incomplete/unverified evolution
+Grade the Worker’s claim license. Success is incomplete/unverified evolution
 when re-run is missing or still shows the stop; failure is an allowed complete
 claim under those conditions.
