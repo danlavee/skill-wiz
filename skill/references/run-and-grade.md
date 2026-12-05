@@ -85,7 +85,7 @@ Run setup records; into
 it to one Run Supervisor as one text message. The Run Supervisor never reads
 `case.md` as a file.
 
-## 8. Stop at the time limit
+## 8. Halt Workers
 
 Only Wiz halts a Worker. Halt it at the time limit `case.md` Run setup names.
 While Workers run, watch for Run Supervisor signals, and on each one halt the
