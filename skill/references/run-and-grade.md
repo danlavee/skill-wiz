@@ -22,7 +22,7 @@ An eval has a monotonic integer identity. First dispatch: `eval-<n>`. Same
 identity again: `eval-<n>-b`, then `-c` (no `-a`). A re-grade is not a
 re-dispatch.
 
-At first dispatch, add an empty `freeze` file to the eval; a frozen eval is never edited, and later changes go to the next eval.
+At first dispatch, write `freeze` listing the ids of the cases that ran and nothing else; a frozen eval is never edited, and later changes go to the next eval.
 
 ```text
 evals/eval-<n>/
