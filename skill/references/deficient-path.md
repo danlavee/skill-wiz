@@ -28,10 +28,10 @@ starts from an observed fault.
    Residual is verified only with its origin signal (run-and-grade Residual).
 
 2. Cases  [owner: evaluation-design.md]
-   If no qualified case reaches the fault, follow its steps 1–11.
+   If no qualified case reaches the fault, follow its steps 1–12.
 
 3. Run  [owner: run-and-grade.md]
-   Follow its steps 1–13.
+   Follow its steps 1–14.
 
 4. Branch on deficiency
    Clean → adoption-oriented package for the User.

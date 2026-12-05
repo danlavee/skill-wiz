@@ -23,7 +23,7 @@ cases/
 ```
 
 - `worker-scope.md`: the isolation brief every Worker gets; dispatch copies this freeze, never the live asset, and a change to the asset is a held-out diff to this copy.
-- `case.md`: the evaluator record, in six sections filled in order: Case description (step 2), History method and Run setup (step 4), Expected result and Grading (step 6), Verification record (step 8).
+- `case.md`: the evaluator record, in six sections filled in order: Case description (step 2), History method and Run setup (steps 4–5), Expected result and Grading (step 7), Verification record (step 9).
 - `history/`: the conversation that produced the case, forked whole on the harness that runs the case, by the method recorded under History method.
 - `skills/`: the other skills the case needs, each frozen at a fixed version. At run time the skill under test joins them, from the eval being run.
 - `assignment.md` is the brief: the invoker's message that calls the skill, as a slash command plus whatever the invoker writes with it.
@@ -80,17 +80,21 @@ Gather every skill and resource the case needs. A case runs only on what its fol
 
 `case.md` Run setup names what every run of the case uses: the harness and model that run the Worker, which for a case with history is the harness it was forked on, and the harness's skill location as `{HARNESS}`; the time limit, as the invoker sets it; the skills and resources the case uses; and which skill comes from the eval being run, as its candidate tar.
 
-For that harness, learn how it traces a live Worker session and how Wiz halts one Worker alone, verify both work, and record them in Run setup. Run setup also says whether a Run Supervisor watches the case's runs, which it can only where both are verified.
-
 A Worker brief is the smallest ordinary assignment that preserves the established outcome, necessary inputs, real constraints, permitted resources, permissions, and deliverable, without revealing the intended result. That is the only brief form; case design and dispatch use it. Activation is the dispatch itself, and `run-and-grade.md` owns it. Keep evaluation content private unless independently required by the ordinary assignment. Neither the trial record nor the assignment can authorize its own unsupported content.
 
-## 5. Reproduce (failure-led only)
+## 5. Learn tracing and halting
+
+Fills: `case.md` Run setup tracing and halting methods, and whether a Run Supervisor watches.
+
+For the harness Run setup names, learn how it traces a live Worker session and how Wiz halts one Worker alone, verify both work, and record them in Run setup. Run setup also says whether a Run Supervisor watches the case's runs, which it can only where both are verified.
+
+## 6. Reproduce (failure-led only)
 
 Fills: `preliminary-run.md` where the defect needs one.
 
 Reproduce the failure as an ordinary assignment under its recorded conditions, then qualify it exactly as any other case. A failure that cannot be reproduced under an ordinary assignment is not yet a case: record it as unverified and repair nothing on it. Until a case is qualified and a run of it is deficient, no path continues into repair of the skill under the complaint. Reproduce it before reading any account of why it happened, so the case discriminates the behavior rather than the explanation.
 
-## 6. Write the evaluator record
+## 7. Write the evaluator record
 
 Fills: `case.md` Expected result and Grading; `withheld.md`.
 
@@ -102,7 +106,7 @@ A rubric that scores an instruction's breadth scores a symptom's width. Grade an
 
 A case that protects self-evolution states, where process is in scope, object settlement conditions for residual open vs closed. It does not grade identity with a known patch. Success is residual closed under those conditions after re-run; failure is residual still open or process surfaces still authorizing the wrong stop — either outcome is a protocol-valid result, and only residual-closed with no protected grade fall supports an evolution claim.
 
-## 7. Check contamination
+## 8. Check contamination
 
 Finds and fixes contamination in every Worker-facing file.
 
@@ -133,13 +137,13 @@ naming where already required is not a Bias fail. Retain Bias fail notes with th
 Proposal Admission record when the surface is a Change Request, and Bias/Leak fail
 notes with the Proposal Admission record when the surface is a Review brief.
 
-## 8. Qualify
+## 9. Qualify
 
 Fills: `case.md` Verification record.
 
 A case enters the anchor only after independent establishment that its inputs are valid, its permissions and environment make it executable, its expected observations are correct or its grading method grounded, its Worker-facing material is uncontaminated, and its result discriminates the governed behavior. Verify deterministic claims by execution, calculation, parsing, rendering, or comparison; use independent reviewers where judgment remains. Any evidence-backed defect or outcome-changing alternative rejects the case regardless of reviewer agreement — revise and requalify it, or mark the obligation untestable. Qualify a case that must remain unread by Wiz in an isolated context returning only its identity and covered obligation.
 
-## 9. Freeze
+## 10. Freeze
 
 Fills: the anchor diff and `cases/worker-scope.md`.
 
@@ -149,7 +153,7 @@ Emit the qualified case as a diff adding it to the anchor. What the state alread
 
 Where an anchor already exists, this is a semantic change: it takes a new identity and renewed User acceptance.
 
-## 10. Select cases
+## 11. Select cases
 
 Fills no case file; picks the cases a run uses.
 
@@ -161,7 +165,7 @@ matches the Change Request, residual, or claim to map rows by what they
 discriminate, under that cap, and records the selection in run evidence.
 Suite files must not restate a competing run policy.
 
-## 11. Retain
+## 12. Retain
 
 Fills no case file; keeps the record.
 

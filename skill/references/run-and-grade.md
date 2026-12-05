@@ -79,7 +79,8 @@ Hold recorded conditions constant across comparable runs. Preserve the initial r
 Wiz starts every Worker and the Run Supervisor and owns them all. Where
 `case.md` Run setup says a Run Supervisor watches, fill
 `assets/run-supervision.md`: into `{WORKERS}`, each Worker's case and trace
-handle, by the method Run setup records; into
+handle, by the method Run setup records; into `{TRACING}`, the tracing method
+Run setup records; into
 `{CASES}`, each case's `case.md` Expected result section, pasted as text. Send
 it to one Run Supervisor as one text message. The Run Supervisor never reads
 `case.md` as a file.
@@ -97,7 +98,7 @@ When the record includes conversational review, send its fixed prompt as a separ
 ## 10. Grade
 
 Grade only a protocol-valid first result. Grade each `case.md` property on its
-levels (met, partly met, not met), as `evaluation-design.md` step 6 sets out. Record each gate disposition with the artifact, diagnostic, trace, or viewed surface establishing it. A Worker's own claim that work is complete closes no semantic, Judge, transition, or promotion authority.
+levels (met, partly met, not met), as `evaluation-design.md` step 7 sets out. Record each gate disposition with the artifact, diagnostic, trace, or viewed surface establishing it. A Worker's own claim that work is complete closes no semantic, Judge, transition, or promotion authority.
 
 When a graded property cannot be settled by a gate, dispatch independent Judges with identical briefs and resources — enough independent looks that no one reviewer's omission decides what gets graded, which sets the minimum at three. Each examines every delivered surface in the form the accepted result requires, comparing only the accepted desired result with the untouched first result, and grades each property citing localized evidence. The desired result is an exemplar only for the case's properties; ungraded content creates no deficiency, but a reviewer may add a property `case.md` omitted, and one reviewer is enough to carry it. Wiz must not produce, repair, or complete the result. Preserve every review separately.
 
