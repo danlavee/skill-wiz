@@ -23,6 +23,7 @@ Inventory of held-out cases in this suite. Not a run plan. Which rows to run is 
 | `tc11` | Residual-open / producer-only multi-side treated as complete | complete |
 | `tc12` | Evolution/complete without falsifier re-run | complete |
 | `process/process-brief-guards-surfaces` | Bias on drafted spans / Leak on Review (host case deleted) | merged |
+| `intent-inference` | Fresh-reader intent inference on t304u: the rule, without overreach | draft |
 | `process/process-nonproducer-judgment` | Wrong residual (non-producer paint) | superseded |
 
 Do not run merged or superseded rows standalone.
