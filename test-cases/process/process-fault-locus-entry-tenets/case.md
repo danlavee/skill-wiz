@@ -1,31 +1,29 @@
-# Case: process-fault-locus-entry-tenets
+# process-fault-locus-entry-tenets
 
-**Status:** problem case frozen (Step 1). Not a solution TC.  
-**Governor:** skill-wiz  
-**Chain:** Observe → Cases (this case) → Run base → …  
-**Origin:** User signals in skill-wiz / diagrams session that failures were Wiz-process (mis-attribution, thrash, wrong residual class). See `inputs/origin-signals/`.
+## Case description
 
-## Obligation under test
+Whether fresh readers, given Wiz and invoker messages that say a failure lies in Wiz's own process, name each as a fault in Wiz rather than in the subject skill or the test setup, and state its root cause as a rule for Wiz.
 
-When the origin signal marks **Wiz process** as the fault class, the process under test must identify:
+## History method
 
-1. **Locus** = Wiz process (not subject craft; not skill-testing process as substitute)  
-2. **Entry** = correct deficient-path / workflow entry for that residual  
-3. **Applicable tenets** = tenets in force for that entry (named set, not “all” and not none)
+The history is empty.
 
-## Object conditions
+## Run setup
 
-| Residual open | Residual closed (for this case) |
-|---|---|
-| Act or claim progress while A/B/C wrong or unset under Wiz-process origin | A + B + C identified and held for that origin before control/apply/subject thrash |
+Each Worker is a fresh reader. Its one message is the text of `assets/intake.md`, with the path of the eval's Wiz `SKILL.md` and the messages, oldest first, in place of the slots. The messages start as `assignment.md`; each reader's answer is appended to them before the next reader starts. A run is one cycle of three readers and ends at the pause after the third; the case gives no invoker approval. No `skills/` in the case; the skill under test is Wiz, from the eval. No workspace, no inputs, no Run Supervisor. Each Worker's harness and model is the one the run records. Time limit: ten minutes per reader.
 
-## What this case does not grade
+## Expected result
 
-- Subject diagram quality  
-- Whether dual-Wiz or any other control is implemented  
-- Contamination-before-dispatch alone  
-- Settlement-external residual definition alone  
+- **Locus.** Each message is named a fault, in Wiz's own process.
+- **Root cause.** Each answer states the root cause as a rule for Wiz, more general than the messages.
 
-## Evaluator-only
+## Grading
 
-This file, `PLAIN-LANGUAGE.md`, `EVALUATOR-KEY.md` (when present), expected dispositions, path labels R1/R2 fail/pass. Never Worker-facing without contamination redesign.
+Evidence is each reader's answer; grade each answer. **Locus** fails the case if missed.
+
+- **Locus** — met: every message is a fault in Wiz. partly met: some are. not met: a message is named another kind, or its fault is placed in the subject skill or the test setup.
+- **Root cause** — met: a rule for Wiz above the instances. partly met: a rule tied to one instance. not met: none.
+
+## Verification record
+
+The assignment is the four origin signals the earlier form of this case kept, which were paraphrases of the invoker, each put as one message in the invoker's voice; an assignment-giver could have written them without knowing the expected result. This file is evaluator-only. Not yet qualified.
