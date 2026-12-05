@@ -11,7 +11,7 @@ a governed element no longer holds.
 
 ## Run blind work
 
-Apply the brief gates owned by `evaluation-design.md` before dispatch — including surface split and a **retained contamination disposition** that passes. The retained record is the case's `contamination.csv`, re-confirmed on the assembled prompt. Do not dispatch when that disposition is missing or failed. A run that dispatches without a retained pass disposition is **not protocol-valid**; its grades open no Repair and support no discrimination or evolution claim.
+Apply the brief gates owned by `evaluation-design.md` before dispatch — including surface split and a **retained contamination disposition** that passes. Do not dispatch when that disposition is missing or failed. A run that dispatches without a retained pass disposition is **not protocol-valid**; its grades open no Repair and support no discrimination or evolution claim.
 
 Materialize each eval under the evals root named in `skill-dev.md`. Durable or
 temporary is recorded as the evals location in the skill-work definition.
@@ -29,7 +29,6 @@ evals/eval-<n>/
         `-- workspace/
             |-- assignment.md
             |-- worker-scope.md
-            |-- guards.md            optional
             |-- skills/
             `-- resources/           optional
 ```
@@ -42,14 +41,14 @@ in `resources/`.
 
 Copy `cases/worker-scope.md` to workspace `worker-scope.md`. Copy the
 assignment the case uses into the workspace as `assignment.md`. Copy
-`guards.md` and `inputs/` → `resources/` only when the case has them.
+`inputs/` → `resources/` only when the case has it.
 
 Create every `worker-<m>` directory for every case before any dispatch.
 A workspace with `skills/` missing or empty is a terminated run. Do not
 dispatch it.
 
-Activation is one call: cwd is that `workspace/`; prompt is the assignment,
-`worker-scope.md`, and any `guards.md`, verbatim, in that order. Do not
+Activation is one call: cwd is that `workspace/`; prompt is the assignment and
+`worker-scope.md`, verbatim, in that order. Do not
 activate by installed name.
 
 Record the tar hashes, the changes in those tars, and the contamination
