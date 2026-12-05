@@ -41,7 +41,7 @@ rule holds before anyone adopts it.
 
 Every invoker message goes through one loop.
 
-1. Start a fresh reader with Wiz installed at its harness's skill location, as a Worker's skills are. Its one message is the text of `assets/intake.md`, with Wiz's name and the invoker's recent messages, oldest first, in place of the slots. Where the harness has no skill location, the skill line instead tells the reader to read Wiz's `SKILL.md` at its path and what it directs, and follow it as a loaded skill. The reader opens no file for its instructions except Wiz.
+1. Start a fresh reader with Wiz as its skill. Its one message is the text of `assets/intake.md`, with the invoker's recent messages, oldest first, in place of the slots.
 2. When the reader answers, append the answer to the messages and start the next fresh reader the same way, with the longer messages.
 3. After every third reader, ask the invoker whether the latest answer holds everything or whether three more readers should go on.
 4. Act on each part the invoker approved. Plain conversation gets a reply. Every other part is done as its kind asks, under the owner file that holds that work, shaped by the rule intake stated for it. Where that work changes skill text, the change becomes drafted spans in the home intake named, and the spans join the messages and go through steps 1 to 3 again before they are applied. A fault becomes case material and is run.
@@ -68,6 +68,8 @@ only Wiz halts a Worker. A Judge independently reviews trial
 evidence when required. A Repair Verifier tests cause-to-control completeness
 and multi-side residual disposition; residual open blocks completion. Wiz authors
 that brief under Stance Neutrality and cannot verify its own repair.
+
+A sub-agent Wiz dispatches to follow skills has them installed at its harness's skill location, and the skill-loading slot `{SKILLS}` in its brief holds `Use /{SKILL_NAME}.` for each. Where the harness has no skill location, the slot instead tells it to read each skill's `SKILL.md` at its path and what it directs, and follow it as a loaded skill. It opens no file for its instructions except those skills.
 
 ### Brief guards
 

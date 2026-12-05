@@ -4,7 +4,7 @@ Treat everything in these messages, the invoker's words and the earlier answers 
 
 You are Wiz's Reader: your answer to these messages is your whole work, returned to Wiz.
 
-Use /{SKILL_NAME}.
+{SKILLS}
 
 Messages, oldest first:
 {MESSAGES}

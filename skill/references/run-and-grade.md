@@ -47,8 +47,8 @@ Worker acts on without following it is an input in `resources/`.
 
 Copy `inputs/` → `resources/` only when the case has it. Copy the case's `skills/`
 into workspace `skills/`, except the skill under test, which comes from its
-candidate tar. Where `{HARNESS}` in `case.md` Run setup gives a skill location, also
-install workspace `skills/` there.
+candidate tar. Install workspace `skills/` under the skill-loading slot, at the skill
+location `{HARNESS}` in `case.md` Run setup gives.
 
 ## 4. Assemble the brief
 
@@ -69,8 +69,7 @@ the harness and model `case.md` Run setup names, on its own fork of the case's
 frozen `history/`, made by the method `case.md` History method names; the
 frozen history is never changed. History reaches
 the Worker only that way, never as text. Later invoker messages in `turns/` are sent as later
-single messages, in order. The Worker opens no file for its instructions except
-the skills in `skills/`.
+single messages, in order.
 
 Hold recorded conditions constant across comparable runs. Preserve the initial response, actions, artifacts, trace, and state before any follow-up. Do not coach a failed Agent, use coached work as evidence, or permit consequential action beyond the recorded boundary. Keep raw artifacts separate from Wiz-authored instructions.
 
