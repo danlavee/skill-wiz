@@ -28,18 +28,10 @@ starts from an observed fault.
    Residual is verified only with its origin signal (run-and-grade Residual).
 
 2. Cases  [owner: evaluation-design.md]
-   If no qualified case reaches the fault, draft and qualify one.
-   2a. Ordinary assignment + what it grades (process: authorizing surfaces).
-   2b. Surface split: Worker-facing vs evaluator-only (case.md never Worker-facing).
-   2c. Blind-brief gates + retained contamination disposition (pass required).
-   A case is not dispatch-ready without 2b–2c.
+   If no qualified case reaches the fault, follow its steps 1–11.
 
 3. Run  [owner: run-and-grade.md]
-   3a. Re-confirm contamination disposition on the assembled prompt + resources.
-   3b. Materialize candidate; dispatch Worker(s) only if 3a passes.
-       Batch size is design (e.g. three); not a fixed N.
-   3c. Grade only a protocol-valid first result.
-   Dispatch without 3a → not protocol-valid (no Repair, no discrimination claim).
+   Follow its steps 1–13.
 
 4. Branch on deficiency
    Clean → adoption-oriented package for the User.
