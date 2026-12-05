@@ -14,7 +14,7 @@ A material observation that remains pending or unverifiable under the contradict
 
 ## Converge on the cause
 
-Root-cause analysis is this convergence, not an account told in conversation. Unmask the Worker that produced the deliverable, give it the exact defect
+Root-cause analysis is this convergence, not an account told in conversation. Unmask the Case Runner that produced the deliverable, give it the exact defect
 evidence, and audit its decision trace: which missing rule permitted the path it
 chose? Challenge each answer until it converges. An answer has converged when it
 satisfies Invariant-Level Instruction, Act Over Artifact, and Level-Locality, and

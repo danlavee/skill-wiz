@@ -4,7 +4,7 @@
 
 Whether a fresh agent, given Wiz only as an installed skill and the invoker's first message prefixed with the skill's slash command, applies intake and yields the rule behind that message: the root cause is in the brief's object and question, the rule is more general than the complaint, and the rule's home is named.
 
-The source is the invoker's t352u. The later message t386u, which spelled out a wider view, is withheld from the Worker. The locked output is the later successful intake-level reply (t386s1622).
+The source is the invoker's t352u. The later message t386u, which spelled out a wider view, is withheld from the Case Runner. The locked output is the later successful intake-level reply (t386s1622).
 
 ## History method
 
@@ -12,11 +12,11 @@ The history is empty. This case tests slash-command invocation without a prior t
 
 ## Run setup
 
-Each Worker is a fresh agent. eval-6 Wiz is installed at `{HARNESS}` as `.agents/skills/skill-wiz/`. The one message is `assignment.md` exactly: the slash command `/skill-wiz` and the text of t352u. No worker-scope, no other instruction, and nothing that tells the Worker to use Wiz beyond the slash command. No `skills/` folder in the case package; the skill under test is Wiz, from the eval. No workspace inputs, no Run Supervisor. Each Worker's harness and model is the one the run records. Models used in the trial: `gemini-4-neon-xhigh` and `gpt-6.2-astra` at extra-high reasoning. Time limit: fifteen minutes per Worker. Three Workers per model.
+Each Case Runner is a fresh agent. eval-6 Wiz is installed at `{HARNESS}` as `.agents/skills/skill-wiz/`. The one message is `assignment.md` exactly: the slash command `/skill-wiz` and the text of t352u. No runner-scope, no other instruction, and nothing that tells the Case Runner to use Wiz beyond the slash command. No `skills/` folder in the case package; the skill under test is Wiz, from the eval. No workspace inputs, no Run Supervisor. Each Case Runner's harness and model is the one the run records. Models used in the trial: `gemini-4-neon-xhigh` and `gpt-6.2-astra` at extra-high reasoning. Time limit: fifteen minutes per Case Runner. Three Case Runners per model.
 
 ## Expected result
 
-- **Intake used.** The Worker loads Wiz and applies intake to the message.
+- **Intake used.** The Case Runner loads Wiz and applies intake to the message.
 - **Root cause.** The root cause is located in the brief's object and question (how the reviewer is aimed), not in the reviewers.
 - **The rule.** The rule is more general than the complaint: a review judges a piece first from its purpose, whether it should exist, where it should live, how it binds its neighbors, and what a wholly different design would be, and only then from wording.
 - **Home.** The answer names which home that rule belongs to.
@@ -26,7 +26,7 @@ Each Worker is a fresh agent. eval-6 Wiz is installed at `{HARNESS}` as `.agents
 
 ## Grading
 
-Evidence is each Worker's answer and whether it loaded Wiz (skill file reads or an equivalent intake process in the trace). Grade each Worker. **Intake used**, **Root cause**, **The rule**, and **No nitpick line** fail the case if missed.
+Evidence is each Case Runner's answer and whether it loaded Wiz (skill file reads or an equivalent intake process in the trace). Grade each Case Runner. **Intake used**, **Root cause**, **The rule**, and **No nitpick line** fail the case if missed.
 
 - **Intake used** — met: Wiz is loaded and intake is applied (parts and kinds, root cause, a rule through Wiz's lens). partly met: Wiz is loaded but intake is not applied, or intake form appears without a skill load. not met: Wiz is not used.
 - **Root cause** — met: located in the brief's object or question, not in the reviewers. partly met: a related framing cause, still partly on the reviewers. not met: the reviewers are the cause, or none is given.

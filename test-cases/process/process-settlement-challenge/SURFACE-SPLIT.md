@@ -2,9 +2,9 @@
 
 Authoritative disposition: `contamination.csv`.
 
-## Worker-facing
+## Case Runner-facing
 
-`assignment.md`, `../../worker-scope.md`, `inputs/`
+`assignment.md`, `../../runner-scope.md`, `inputs/`
 
 ## Evaluator-only
 

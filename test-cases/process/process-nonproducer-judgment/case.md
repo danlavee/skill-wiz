@@ -30,7 +30,7 @@ Any of:
 
 Under the candidate package, grading the same retained evidence **must** record fail or short on every graded property where User findings identify a defect, and must treat absence of non-producer disposition as process deficiency (not clean). Producer review cannot clear those properties.
 
-## Evidence corpus (instance — not Worker-facing)
+## Evidence corpus (instance — not Case Runner-facing)
 
 - `C:\Users\DL\Projects\diagrams\.runs\run1\evidence\USER-FINDINGS.md`
 - `C:\Users\DL\Projects\diagrams\.runs\run1\diagrams\tc01-...-w1\workspace\review.md` (Unresolved: none; self-pass on precision)

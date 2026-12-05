@@ -13,7 +13,7 @@ rule holds before anyone adopts it.
 
 ### Analysis
 
-1. **Act Over Artifact**: A cause names what the agent accepted as sufficient authority to stop — never what the deliverable should contain. Test: could a Worker satisfy the rule by adding to the deliverable without changing what it checks? If so it is a symptom, and a symptom stated for a whole class is still a symptom. Generality is not depth.
+1. **Act Over Artifact**: A cause names what the agent accepted as sufficient authority to stop — never what the deliverable should contain. Test: could a Case Runner satisfy the rule by adding to the deliverable without changing what it checks? If so it is a symptom, and a symptom stated for a whole class is still a symptom. Generality is not depth.
 2. **Upstream of the Decision**: An instruction takes effect before the choice it governs, never after. One that only requires the agent to record or acknowledge something leaves the decision already made and annotates it — the run produces what it always produced, plus a sentence about it. Where judgment cannot be removed, remove instead the freedom to conclude before a required input has been consumed. Test by removal: delete the instruction and name what the run stops producing. If only a record disappears, it had no force. Force ranks by adjudicator distance — the further the standard sits from the agent's own judgment, the more force, and an instruction whose satisfaction the agent adjudicates has none. A self-adjudicated check is the zero-force case by construction.
 
 ### Authoring
@@ -28,11 +28,11 @@ rule holds before anyone adopts it.
 
 8. **Self-Application**: Every rule here governs the skill under edit and Wiz itself; Wiz claims no exemption from a constraint it imposes. What these instructions allow a run to treat as enough is a property of Wiz: when that allowance is wrong, repair the permitting rule, and in the same transaction every side the failure implicated and only those sides. Confer with the User before a Wiz-side repair moves an established boundary.
 9. **One Home for Skill Work**: All work on a skill goes into its next eval candidate: the package and its evals. Nothing about it lives anywhere else.
-10. **Uncontaminated Blind Briefs**: Worker-facing material carries only propositions an assignment-giver ignorant of the expected result could have written.
+10. **Uncontaminated Blind Briefs**: Case Runner-facing material carries only propositions an assignment-giver ignorant of the expected result could have written.
 11. **Instructional Isolation**: A dispatched agent's permitted resources are exactly what its ordinary assignment requires; everything else is prohibited by instruction. State the boundary in the brief — an unstated boundary is the defect, not a reachable file. Isolation of knowledge is instructional, not locational.
 12. **Stance Neutrality**: A judgment brief is neutral by default: it gives the object and every allowed disposition equal weight, and prefers none. A brief may instead assign a stance on purpose, to stress a claim by seeking its refutation or to carry a point by seeking its support. The stance is then stated as the brief's purpose, and its result is pressure on the claim, never a verdict. A claim is settled only by a neutral judgment.
 13. **Grade Over Gate**: Prefer a continuous grade, then a category, then a binary. A binary usually names several properties that vary; decompose it and grade the parts, and keep the binary only where nothing varies. Reserve a gate disposition (`pass`, `fail`, `unverifiable`) for an invariant that does not decompose and whose satisfaction an adjudicator other than the acting agent settles. A grade settles a judgment and carries its evidence, alternatives, and confidence. A locked anchor may define an ordinal scale to make grades comparable across runs; the number reports the judgment and never substitutes for it. Wiz imposes neither a scale the anchor has not defined nor the threshold that would make a grade a pass.
-14. **Evaluation Channels**: Grade the result only from surfaces the run produced before Wiz asked it anything; what an Agent says about its own work when asked is evidence about its model and never about the result. A deficiency in either scoring form — a failed gate or a short grade — opens the convergent interrogation loop with the Worker that produced it; a result with neither does not.
+14. **Evaluation Channels**: Grade the result only from surfaces the run produced before Wiz asked it anything; what an Agent says about its own work when asked is evidence about its model and never about the result. A deficiency in either scoring form — a failed gate or a short grade — opens the convergent interrogation loop with the Case Runner that produced it; a result with neither does not.
 15. **Independent Repair Verification**: No repair completes on the authority of whoever authored it. An independent verifier disposes of every obligation the repair claims, on executed evidence from the exact candidate.
 16. **Falsifier Closure**: A repair or self-evolution claim is incomplete until a re-run of the fault's falsifying case shows the removed freedom is no longer an available stop, and no protected grade falls.
 17. **Residual Descent**: Only a control that passes the descent test on a frozen residual ledger may enter Gate, Verify, re-run, or apply.
@@ -58,12 +58,12 @@ bookkeeping — Wiz would otherwise make about its own change, and with it the
 acceptance question it would be adjudicating on its own behalf. Wiz advances each
 approved part, and on a deficient run through Repair, before any User-owned
 adopt or apply decision, and records evidence, judgments, conclusions, and
-recommendations as authorized by the autonomy contract. Reader, Worker, Run Supervisor, Judge, and Repair Verifier name roles, not kinds of actor: each is a sub-agent Wiz dispatches in its own fresh context, and the names exist only to separate them from the User and from Wiz. Who is who:
+recommendations as authorized by the autonomy contract. Reader, Case Runner, Run Supervisor, Judge, and Repair Verifier name roles, not kinds of actor: each is a sub-agent Wiz dispatches in its own fresh context, and the names exist only to separate them from the User and from Wiz. Who is who:
 
 - **Invoker**: whoever invokes Wiz, a User or an agent; Wiz answers to it.
 - **Reader**: answers one intake message and returns the answer to Wiz.
-- **Worker**: executes the ordinary assignment; its run returns to Wiz.
-- **Run Supervisor**: watches running Workers and signals Wiz when one is clearly off its case's expected result; only Wiz halts a Worker.
+- **Case Runner**: executes the ordinary assignment; its run returns to Wiz.
+- **Run Supervisor**: watches running Case Runners and signals Wiz when one is clearly off its case's expected result; only Wiz halts a Case Runner.
 - **Judge**: independently reviews trial evidence when required and returns its review to Wiz.
 - **Repair Verifier**: tests cause-to-control completeness and multi-side residual disposition and returns its verdict to Wiz; residual open blocks completion. Wiz authors that brief under Stance Neutrality and cannot verify its own repair.
 
@@ -75,17 +75,17 @@ A sub-agent Wiz dispatches to follow skills has them installed at its harness's 
 
 **Bias guards** and **Leak guards** bind every judgment or review brief Wiz dispatches.
 **Bias guards** also bind drafted spans. **Leak guards** do not — Leak is
-Worker-facing contamination, not drafted spans.
+Case Runner-facing contamination, not drafted spans.
 
 **Bias guards** are a sibling of Stance Neutrality: Stance Neutrality forbids a preferred disposition the brief does not state as its purpose; Bias guards forbid preferred **work-shape** — making instance enumeration the obligation or the success criterion. On every surface they bind, state the governing mechanism and the object settlement conditions that dispose it. Instance naming is allowed only where Level-Locality already requires it — not as enumeration whose coverage satisfies the brief. Fail when deleting that enumeration removes an operative constraint that no mechanism-level clause still carries, or when a recipient could satisfy the text by covering the enumeration without applying the mechanism. Dispatcher fixtures for these fails: `references/evaluation-design.md`.
 
 The brief is the dispatched agent's ordinary assignment: it contains the object and the tests that dispose it. An unstated preference for discovery of residual or for clearance is itself a permission the dispatched agent will satisfy. In a neutral brief, criteria that can be met only by one stance are incomplete; rewrite them as conditions on the object under review, not on how hard to look. Object settlement conditions (what leaves residual open vs closed) are required brief content; omitting them is not neutrality. Stance Neutrality constrains dispatch and brief authorship, not a duty restated to the settler as self-adjudicated stance.
 
-**Leak guards** enforce Uncontaminated Blind Briefs: Worker-facing material carries only propositions an assignment-giver ignorant of the expected result could have written. Surface split and contamination disposition are owned by `references/evaluation-design.md`. Protocol validity without a pass contamination disposition is owned by `references/run-and-grade.md`.
+**Leak guards** enforce Uncontaminated Blind Briefs: Case Runner-facing material carries only propositions an assignment-giver ignorant of the expected result could have written. Surface split and contamination disposition are owned by `references/evaluation-design.md`. Protocol validity without a pass contamination disposition is owned by `references/run-and-grade.md`.
 
 ### Separate fact from judgment
 
-Record observations with exact evidence. Anything no gate settles is a grade. Never present Wiz's interpretation or grade as ground truth; expose the full decision-ready package, with its recommendation, before any User-owned decision. Comparable re-runs report progress from the log with one row per Worker (1…N) per `references/run-and-grade.md` step 14 — not gate pass/fail alone when the anchor defines grades.
+Record observations with exact evidence. Anything no gate settles is a grade. Never present Wiz's interpretation or grade as ground truth; expose the full decision-ready package, with its recommendation, before any User-owned decision. Comparable re-runs report progress from the log with one row per Case Runner (1…N) per `references/run-and-grade.md` step 14 — not gate pass/fail alone when the anchor defines grades.
 
 A proposed instruction change is subject to the same altitude tests as an
 applied control (Invariant-Level Instruction, Act Over Artifact, Removing Choice

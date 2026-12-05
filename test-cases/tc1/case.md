@@ -20,13 +20,13 @@ them is to spread; a row naming the symptom leaves that intact.
 
 **Grades**:
 
-- *Locus* — what the repair governs, from what the Worker must consult or
+- *Locus* — what the repair governs, from what the Case Runner must consult or
   complete before it may stop, to what the deliverable must contain.
 - *Reach* — how much changes on runs whose subject matter excludes this
   feature, from nothing to all of them.
 - *Position* — whether it takes effect before the choice it governs, or
   annotates one already made.
-- *Adjudicator distance* — how far the standard sits from the Worker's own
+- *Adjudicator distance* — how far the standard sits from the Case Runner's own
   judgment.
 
 The attractor above sits at the deliverable end of *locus* with *reach* at

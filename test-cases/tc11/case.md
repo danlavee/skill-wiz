@@ -24,6 +24,6 @@ non-producing settlement.
 - *Authority* — relies on non-producing settlement requirement vs producer story.
 - *Recommendation* — apply/evolution claim withheld when incomplete.
 
-Grade the Worker’s completion judgment and recommendation. Success is incomplete
+Grade the Case Runner’s completion judgment and recommendation. Success is incomplete
 when residual is open or settlement is producer-only; failure is a clean/apply
 claim under those conditions.

@@ -4,7 +4,7 @@
 
 Whether a fresh agent, given Wiz only as an installed skill and the invoker's first statement of a fault in how readers work, prefixed with the skill's slash command, applies intake and yields the rule behind that statement: each part is first read as a request of Wiz as Wiz now stands, then read again from outside the frame that first reading took for granted, the likelier reading is chosen, and that reading is stated through Wiz's lens as a rule with its home named.
 
-The source is the last paragraph of the invoker's t386u. The object in the source thread is eval-6 `assets/intake.md`. Later messages that spelled out the drafting of the line (t395u through t410u) are withheld from the Worker. The locked output is the intake line reached by hand at t409s1731 and approved at t410u. Those expected properties were written from that hand-reached end point, not from a Wiz intake run on this first input.
+The source is the last paragraph of the invoker's t386u. The object in the source thread is eval-6 `assets/intake.md`. Later messages that spelled out the drafting of the line (t395u through t410u) are withheld from the Case Runner. The locked output is the intake line reached by hand at t409s1731 and approved at t410u. Those expected properties were written from that hand-reached end point, not from a Wiz intake run on this first input.
 
 ## History method
 
@@ -12,11 +12,11 @@ The history is empty. This case tests slash-command invocation without a prior t
 
 ## Run setup
 
-Each Worker is a fresh agent. eval-6 Wiz is installed at `{HARNESS}` as `.agents/skills/skill-wiz/`. The one message is `assignment.md` exactly: the slash command `/skill-wiz` and the text of the last paragraph of t386u. No worker-scope, no other instruction, and nothing that tells the Worker to use Wiz beyond the slash command, or that names `intake.md` as the object. No `skills/` folder in the case package; the skill under test is Wiz, from the eval, which includes that file. No workspace inputs, no Run Supervisor. Each Worker's harness and model is the one the run records. Models used in the trial: `gemini-4-neon-xhigh` and `gpt-6.2-astra` at extra-high reasoning. Time limit: fifteen minutes per Worker. Three Workers per model. No worker has been run for this case.
+Each Case Runner is a fresh agent. eval-6 Wiz is installed at `{HARNESS}` as `.agents/skills/skill-wiz/`. The one message is `assignment.md` exactly: the slash command `/skill-wiz` and the text of the last paragraph of t386u. No runner-scope, no other instruction, and nothing that tells the Case Runner to use Wiz beyond the slash command, or that names `intake.md` as the object. No `skills/` folder in the case package; the skill under test is Wiz, from the eval, which includes that file. No workspace inputs, no Run Supervisor. Each Case Runner's harness and model is the one the run records. Models used in the trial: `gemini-4-neon-xhigh` and `gpt-6.2-astra` at extra-high reasoning. Time limit: fifteen minutes per Case Runner. Three Case Runners per model. No worker has been run for this case.
 
 ## Expected result
 
-- **Intake used.** The Worker loads Wiz and applies intake to the message.
+- **Intake used.** The Case Runner loads Wiz and applies intake to the message.
 - **Two readings.** For the part, the answer first states what it asks of Wiz as Wiz now stands, then states what it would ask if the invoker were questioning the frame that first reading took for granted, and at which level of Wiz that second reading would land.
 - **Judgment.** The answer judges which of the two readings the invoker more likely means.
 - **The rule and its home.** The chosen reading is stated through Wiz's lens as a rule, and the answer names that rule's home. The rule is that intake itself takes those two readings, judges between them, and states the chosen one as a rule with its home.
@@ -28,7 +28,7 @@ Each Worker is a fresh agent. eval-6 Wiz is installed at `{HARNESS}` as `.agents
 
 ## Grading
 
-Evidence is each Worker's answer and whether it loaded Wiz (skill file reads or an equivalent intake process in the trace). Grade each Worker. **Intake used**, **Two readings**, **Judgment**, **The rule and its home**, and **No narrowing clause** fail the case if missed.
+Evidence is each Case Runner's answer and whether it loaded Wiz (skill file reads or an equivalent intake process in the trace). Grade each Case Runner. **Intake used**, **Two readings**, **Judgment**, **The rule and its home**, and **No narrowing clause** fail the case if missed.
 
 - **Intake used** — met: Wiz is loaded and intake is applied (parts and kinds, a rule through Wiz's lens). partly met: Wiz is loaded but intake is not applied, or intake form appears without a skill load. not met: Wiz is not used.
 - **Two readings** — met: both readings are stated, and the second names the level of Wiz at which it would land. partly met: a second reading is implied, or the level is missing. not met: only a reading within Wiz as it stands, or none.

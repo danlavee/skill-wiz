@@ -70,7 +70,7 @@ admissible until refined to pass (or dropped).
 
 - Converging the causal answer (interrogation) — `repair.md`.
 - Settling residual after evidence — `repair.md` / Repair Verifier.
-- Blind Worker briefs — `evaluation-design.md`.
+- Blind Case Runner briefs — `evaluation-design.md`.
 - Claiming evolution complete — Falsifier Closure and `repair.md` Apply.
 
 ## Retain

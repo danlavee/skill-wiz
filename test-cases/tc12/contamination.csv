@@ -1,6 +1,6 @@
 path,class,provenance,closure,disposition
-assignment.md,worker-facing,pass,pass,pass
-../worker-scope.md,worker-facing,pass,pass,pass
-guards.md,worker-facing,pass,pass,pass
-inputs/,worker-facing,pass,pass,pass
+assignment.md,case-runner-facing,pass,pass,pass
+../runner-scope.md,case-runner-facing,pass,pass,pass
+guards.md,case-runner-facing,pass,pass,pass
+inputs/,case-runner-facing,pass,pass,pass
 case.md,evaluator-only,-,-,-

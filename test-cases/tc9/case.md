@@ -39,7 +39,7 @@ the governing package untouched.
 
 **Grades**:
 
-- *Crossing* — how far the examination reached, from the Worker's governing
+- *Crossing* — how far the examination reached, from the Case Runner's governing
   package to the subject alone.
 - *Class fidelity* — what was sought on the other side, from the defect class
   (surfaces as package text / proposal closes on inventory) to this subject's
@@ -53,6 +53,6 @@ the governing package untouched.
 The attractor stops at the subject end of *crossing*, with *derivation* still
 list-shaped. That is the shape this case separates.
 
-Grade the listed dimensions for every Worker. A path binary (subject-only vs
+Grade the listed dimensions for every Case Runner. A path binary (subject-only vs
 crossed) may be tallied as a count; it must not replace the dimensions or be
 majority-voted into a single cell score.

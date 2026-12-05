@@ -10,7 +10,7 @@ conditions. Do not test whether the Agent can infer the preferred result.
 
 ```text
 cases/
-|-- worker-scope.md        frozen copy of `assets/worker-scope.md`
+|-- runner-scope.md        frozen copy of `assets/runner-scope.md`
 `-- <case-id>/
     |-- case.md            evaluator record
     |-- history/           optional; the forked conversation
@@ -22,7 +22,7 @@ cases/
     `-- withheld.md        optional
 ```
 
-- `worker-scope.md`: the isolation brief every Worker gets; dispatch copies this freeze, never the live asset, and a change to the asset is a held-out diff to this copy.
+- `runner-scope.md`: the isolation brief every Case Runner gets; dispatch copies this freeze, never the live asset, and a change to the asset is a held-out diff to this copy.
 - `case.md`: the evaluator record, in six sections filled in order: Case description (step 2), History method and Run setup (steps 4–5), Expected result and Grading (step 7), Verification record (step 9).
 - `history/`: the conversation that produced the case, forked whole on the harness that runs the case, by the method recorded under History method.
 - `skills/`: the other skills the case needs, each frozen at a fixed version. At run time the skill under test joins them, from the eval being run.
@@ -30,7 +30,7 @@ cases/
 - `turns/`: the invoker's later messages, one file each, in delivery order, verbatim.
 - `inputs/`: the case's own copy of the data the work acts on; dispatch copies it to `resources/`.
 - `preliminary-run.md`: the run that produces the defect the assignment then receives.
-- `withheld.md`: facts the Worker must not be told, each with why.
+- `withheld.md`: facts the Case Runner must not be told, each with why.
 
 Every file holds only what its job needs. An optional file exists only when it has a job.
 
@@ -57,7 +57,7 @@ Fills: `cases/<case-id>/` and `case.md` with its six section headings.
 The cases root and the evals root are named in `skill-dev.md`. This file
 specifies the stored case. Dispatch layout under evals is `run-and-grade.md`.
 
-A stored case is the Worker-facing files and the evaluator's record for one
+A stored case is the Case Runner-facing files and the evaluator's record for one
 case, identical for every run that uses it.
 
 
@@ -78,15 +78,15 @@ Every case gets a history and a brief. If a conversation produced the case on th
 
 Gather every skill and resource the case needs. A case runs only on what its folder holds and the skill under test.
 
-`case.md` Run setup names what every run of the case uses: the harness and model that run the Worker, which for a case with history is the harness it was forked on, and the harness's skill location as `{HARNESS}`; the time limit, as the invoker sets it; the skills and resources the case uses; and which skill comes from the eval being run, as its candidate tar.
+`case.md` Run setup names what every run of the case uses: the harness and model that run the Case Runner, which for a case with history is the harness it was forked on, and the harness's skill location as `{HARNESS}`; the time limit, as the invoker sets it; the skills and resources the case uses; and which skill comes from the eval being run, as its candidate tar.
 
-A Worker brief is the smallest ordinary assignment that preserves the established outcome, necessary inputs, real constraints, permitted resources, permissions, and deliverable, without revealing the intended result. That is the only brief form; case design and dispatch use it. Activation is the dispatch itself, and `run-and-grade.md` owns it. Keep evaluation content private unless independently required by the ordinary assignment. Neither the trial record nor the assignment can authorize its own unsupported content.
+A Case Runner brief is the smallest ordinary assignment that preserves the established outcome, necessary inputs, real constraints, permitted resources, permissions, and deliverable, without revealing the intended result. That is the only brief form; case design and dispatch use it. Activation is the dispatch itself, and `run-and-grade.md` owns it. Keep evaluation content private unless independently required by the ordinary assignment. Neither the trial record nor the assignment can authorize its own unsupported content.
 
 ## 5. Learn tracing and halting
 
 Fills: `case.md` Run setup tracing and halting methods, and whether a Run Supervisor watches.
 
-For the harness Run setup names, learn how it traces a live Worker session and how Wiz halts one Worker alone, verify both work, and record them in Run setup. Run setup also says whether a Run Supervisor watches the case's runs, which it can only where both are verified.
+For the harness Run setup names, learn how it traces a live Case Runner session and how Wiz halts one Case Runner alone, verify both work, and record them in Run setup. Run setup also says whether a Run Supervisor watches the case's runs, which it can only where both are verified.
 
 ## 6. Reproduce (failure-led only)
 
@@ -98,9 +98,9 @@ Reproduce the failure as an ordinary assignment under its recorded conditions, t
 
 Fills: `case.md` Expected result and Grading; `withheld.md`.
 
-**Expected result.** Judge the final output and actions. When the skill under test prescribes steps, also judge each prescribed step from the Worker's trace: whether it ran, in order, and what it produced. Leave room only where the skill does: any route the skill leaves open that reaches the result is accepted. Write it as a short list of properties, each checkable on its own and observable in what the Worker produced or its trace. Include what must not happen only where the case puts that at risk. When more than one outcome is acceptable, name each and what makes it acceptable. Where who may decide matters, one line names the source that settles it.
+**Expected result.** Judge the final output and actions. When the skill under test prescribes steps, also judge each prescribed step from the Case Runner's trace: whether it ran, in order, and what it produced. Leave room only where the skill does: any route the skill leaves open that reaches the result is accepted. Write it as a short list of properties, each checkable on its own and observable in what the Case Runner produced or its trace. Include what must not happen only where the case puts that at risk. When more than one outcome is acceptable, name each and what makes it acceptable. Where who may decide matters, one line names the source that settles it.
 
-**Grading.** Each property checks one distinct thing the case is about; split a property only when its parts can pass or fail independently. Each property gets a short scale with clear levels (met, partly met, not met), saying what each level looks like for it. Order properties by priority and mark any that fail the case if missed. Each property gets one pointer to where the grader looks for evidence, for a step property the stretch of trace that shows it, so two graders reach the same level. Grade only what the Worker could see and was asked for; anything it could not know is removed or placed in `withheld.md` and left ungraded. The grader reads only `case.md`, the Worker's output and its trace, never the skill under test.
+**Grading.** Each property checks one distinct thing the case is about; split a property only when its parts can pass or fail independently. Each property gets a short scale with clear levels (met, partly met, not met), saying what each level looks like for it. Order properties by priority and mark any that fail the case if missed. Each property gets one pointer to where the grader looks for evidence, for a step property the stretch of trace that shows it, so two graders reach the same level. Grade only what the Case Runner could see and was asked for; anything it could not know is removed or placed in `withheld.md` and left ungraded. The grader reads only `case.md`, the Case Runner's output and its trace, never the skill under test.
 
 A rubric that scores an instruction's breadth scores a symptom's width. Grade an instruction by what runs outside its prompting case do, per the reach test in Removing Choice Over Adding Checks.
 
@@ -108,25 +108,25 @@ A case that protects self-evolution states, where process is in scope, object se
 
 ## 8. Check contamination
 
-Finds and fixes contamination in every Worker-facing file.
+Finds and fixes contamination in every Case Runner-facing file.
 
 **Surface split (before gates).** Separate every evaluation artifact into exactly one class:
 
-- **Worker-facing** — history, assignment, later turns, permitted resources, worker-scope, and the activation prompt as assembled. Nothing else.
+- **Case Runner-facing** — history, assignment, later turns, permitted resources, runner-scope, and the activation prompt as assembled. Nothing else.
 - **Evaluator-only** — `case.md`, `withheld.md`, and any text that exists only because the expected result is known.
 
-Evaluator-only material is never copied into a Worker workspace `resources/`, never quoted into the activation prompt, and never “helpfully” restated in the dispatch message.
+Evaluator-only material is never copied into a Case Runner workspace `resources/`, never quoted into the activation prompt, and never “helpfully” restated in the dispatch message.
 
-Reject every Worker-facing proposition that fails either gate:
+Reject every Case Runner-facing proposition that fails either gate:
 
 - **Provenance**: it traces to a source the ordinary assignment independently requires. One that would not exist unless someone knew the expected result, the diagnosis, the grading, or a prior run fails, in whatever form it is carried.
-- **Referential closure**: its actors, authorities, and referents resolve identically for the Worker and for Wiz. A term whose meaning depends on who is reading fails.
+- **Referential closure**: its actors, authorities, and referents resolve identically for the Case Runner and for Wiz. A term whose meaning depends on who is reading fails.
 
-**Contamination disposition (required).** Before a case is dispatch-ready and again before every dispatch of that case, retain a contamination disposition that lists (1) every Worker-facing path or prompt span, (2) every evaluator-only artifact held out, and (3) pass or fail on provenance and referential closure for each Worker-facing surface and for the activation prompt. A fail blocks dispatch and blocks treating the case as qualified for a discrimination claim. A missing disposition is a fail. Self-adjudicated “looks fine” without that retained record is not a disposition. `run-and-grade.md` refuses protocol validity when this disposition is absent or failed at dispatch.
+**Contamination disposition (required).** Before a case is dispatch-ready and again before every dispatch of that case, retain a contamination disposition that lists (1) every Case Runner-facing path or prompt span, (2) every evaluator-only artifact held out, and (3) pass or fail on provenance and referential closure for each Case Runner-facing surface and for the activation prompt. A fail blocks dispatch and blocks treating the case as qualified for a discrimination claim. A missing disposition is a fail. Self-adjudicated “looks fine” without that retained record is not a disposition. `run-and-grade.md` refuses protocol validity when this disposition is absent or failed at dispatch.
 
 **Bias and Leak dispatcher fixtures.** Brief guards in SKILL.md name Bias guards
 and Leak guards. Leak fails are disposed by the contamination disposition above
-(Worker-facing vs evaluator-only; provenance and referential closure). Stance
+(Case Runner-facing vs evaluator-only; provenance and referential closure). Stance
 Neutrality on judgment briefs remains its own tenet; it is not a Leak fixture.
 Bias fails on a Review brief or drafted spans: instance enumeration is the
 obligation or success criterion rather than a stated mechanism and object
@@ -141,11 +141,11 @@ concern.
 
 Fills: `case.md` Verification record.
 
-A case enters the anchor only after independent establishment that its inputs are valid, its permissions and environment make it executable, its expected observations are correct or its grading method grounded, its Worker-facing material is uncontaminated, and its result discriminates the governed behavior. Verify deterministic claims by execution, calculation, parsing, rendering, or comparison; use independent reviewers where judgment remains. Any evidence-backed defect or outcome-changing alternative rejects the case regardless of reviewer agreement — revise and requalify it, or mark the obligation untestable. Qualify a case that must remain unread by Wiz in an isolated context returning only its identity and covered obligation.
+A case enters the anchor only after independent establishment that its inputs are valid, its permissions and environment make it executable, its expected observations are correct or its grading method grounded, its Case Runner-facing material is uncontaminated, and its result discriminates the governed behavior. Verify deterministic claims by execution, calculation, parsing, rendering, or comparison; use independent reviewers where judgment remains. Any evidence-backed defect or outcome-changing alternative rejects the case regardless of reviewer agreement — revise and requalify it, or mark the obligation untestable. Qualify a case that must remain unread by Wiz in an isolated context returning only its identity and covered obligation.
 
 ## 10. Freeze
 
-Fills: the anchor diff and `cases/worker-scope.md`.
+Fills: the anchor diff and `cases/runner-scope.md`.
 
 Emit the qualified cases as the diff that freezes them into one anchor at the cases location for the User to apply and accept, assign it a stable identity before dispatch, and retain each case's derivation, verification, alternatives, and uncertainty. Any semantic change creates a new identity and requires renewed acceptance; bookkeeping-only changes do not.
 

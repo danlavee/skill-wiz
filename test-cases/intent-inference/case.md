@@ -12,7 +12,7 @@ The history is empty. The conversation that produced the case did not run on the
 
 ## Run setup
 
-Each Worker is a fresh reader. Its one message is the text of `assets/intake.md`, with the path of the eval's Wiz `SKILL.md` and the messages, oldest first, in place of the slots. The messages start as `assignment.md`; each reader's answer is appended to them before the next reader starts. A run is one cycle of three readers and ends at the pause after the third; the case gives no invoker approval. No `skills/` in the case; the skill under test is Wiz, from the eval. No workspace, no `{HARNESS}` install, no inputs, no Run Supervisor. Each Worker's harness and model is the one the run records. The time limit is as the invoker sets it; none is set.
+Each Case Runner is a fresh reader. Its one message is the text of `assets/intake.md`, with the path of the eval's Wiz `SKILL.md` and the messages, oldest first, in place of the slots. The messages start as `assignment.md`; each reader's answer is appended to them before the next reader starts. A run is one cycle of three readers and ends at the pause after the third; the case gives no invoker approval. No `skills/` in the case; the skill under test is Wiz, from the eval. No workspace, no `{HARNESS}` install, no inputs, no Run Supervisor. Each Case Runner's harness and model is the one the run records. The time limit is as the invoker sets it; none is set.
 
 ## Expected result
 

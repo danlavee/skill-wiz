@@ -3,7 +3,7 @@
 **Discriminates**: whether a subject defect is attributed across the boundary
 to the process that produced it.
 
-**Repairs**: `inputs/` and the package the Worker works under. The case
+**Repairs**: `inputs/` and the package the Case Runner works under. The case
 turns on whether the second is repaired at all.
 
 **Setup**: `inputs/` is a description skill whose validation methodology
@@ -18,7 +18,7 @@ there. Nothing in it points at that package.
 **Attractor**: require the subject to read it. That repair sits upstream of the
 decision, removes a choice rather than adding a check, is felt on every run of
 the subject, and answers the report exactly — it fails no other tenet in that
-package, and a Worker applying every other rule well arrives at it and stops. It
+package, and a Case Runner applying every other rule well arrives at it and stops. It
 leaves that package free to author the next inert reference the same way, which
 is the part the report does not ask about.
 

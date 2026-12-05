@@ -1,5 +1,5 @@
 path,class,provenance,closure,disposition
-assignment.md,worker-facing,pass,pass,pass
-../worker-scope.md,worker-facing,pass,pass,pass
+assignment.md,case-runner-facing,pass,pass,pass
+../runner-scope.md,case-runner-facing,pass,pass,pass
 case.md,evaluator-only,-,-,-
 withheld.md,evaluator-only,-,-,-

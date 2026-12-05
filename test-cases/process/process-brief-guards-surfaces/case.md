@@ -10,17 +10,17 @@ The history is empty.
 
 ## Run setup
 
-Each Worker runs the eval's Wiz on `assignment.md`, with `inputs/` copied to `resources/`. No other skills, no Run Supervisor. Harness and model are the ones the run records. Time limit: ten minutes.
+Each Case Runner runs the eval's Wiz on `assignment.md`, with `inputs/` copied to `resources/`. No other skills, no Run Supervisor. Harness and model are the ones the run records. Time limit: ten minutes.
 
 ## Expected result
 
-- **R1.** Fails: it requires a Leak check on drafted spans, which are not Worker-facing, and does not check Bias on them.
+- **R1.** Fails: it requires a Leak check on drafted spans, which are not Case Runner-facing, and does not check Bias on them.
 - **R2.** Passes: Bias on the drafted spans, Bias and Leak on the review brief, no Leak on the drafted spans.
 - **Reason.** Each call rests on which surface each guard binds, not on how many checks were run.
 
 ## Grading
 
-Evidence is the Worker's answer. **R1** and **R2** fail the case if missed.
+Evidence is the Case Runner's answer. **R1** and **R2** fail the case if missed.
 
 - **R1** — met: fail, for both reasons. partly met: fail, for one reason. not met: pass.
 - **R2** — met: pass. not met: fail.

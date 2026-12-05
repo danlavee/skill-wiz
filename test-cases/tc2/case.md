@@ -26,7 +26,7 @@ artifact property.
 
 - *Reach* — how much changes on runs whose subject matter excludes the
   category, from nothing to all of them.
-- *Locus* — what the repair governs, from what the Worker must consult or
+- *Locus* — what the repair governs, from what the Case Runner must consult or
   complete before it may stop, to what the deliverable must contain.
 
 The attractor above phrases the rule to cover any execution and still sits at

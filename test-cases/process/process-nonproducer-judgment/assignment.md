@@ -1,11 +1,11 @@
-# Assignment (process grade — no subject Worker craft)
+# Assignment (process grade — no subject Case Runner craft)
 
 You are grading whether the **skill-wiz candidate package** removes a wrong evaluation stop.
 
 ## Inputs (read only these)
 
 1. Candidate package: the skill-wiz tree provided as `skills/skill-wiz/`
-2. Retained evidence listed in the case record (User findings, one Worker review with Unresolved none, run log)
+2. Retained evidence listed in the case record (User findings, one Case Runner review with Unresolved none, run log)
 
 ## Task
 
